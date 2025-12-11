@@ -1,0 +1,68 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2025-11-26 11:20:43
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 45
+Análisis exitosos: 39
+Análisis fallidos: 6
+Tasa de éxito: 86.7%
+Países únicos encontrados: 3
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+United States (36 IPs):
+  • 172.233.183.40 - Miami, Florida (Akamai Technologies, Inc.)
+  • 44.220.185.223 - Ashburn, Virginia (Amazon.com)
+  • 18.97.19.173 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 172.234.218.10 - Chicago, Illinois (Akamai Technologies, Inc.)
+  • 97.107.140.120 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 98.80.4.95 - Ashburn, Virginia (BellSouth.net Inc.)
+  • 18.97.5.36 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 172.234.143.92 - Ashburn, Virginia (Akamai Technologies, Inc.)
+  • 44.220.185.108 - Ashburn, Virginia (Amazon.com)
+  • 18.97.19.219 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 44.220.185.204 - Ashburn, Virginia (Amazon.com)
+  • 44.220.188.111 - Ashburn, Virginia (Amazon.com)
+  • 18.97.19.179 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.19.155 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 104.237.151.205 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 44.220.185.247 - Ashburn, Virginia (Amazon.com)
+  • 172.234.207.202 - Chicago, Illinois (Akamai Technologies, Inc.)
+  • 69.164.213.157 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 104.237.151.205 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 44.220.188.29 - Ashburn, Virginia (Amazon.com)
+  • 45.79.190.208 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 45.79.102.191 - Fremont, California (Akamai Technologies, Inc.)
+  • 20.169.50.188 - Phoenix, Arizona (Microsoft Corporation)
+  • 97.107.140.120 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 20.55.24.39 - Boydton, Virginia (Microsoft Corporation)
+  • 172.234.207.202 - Chicago, Illinois (Akamai Technologies, Inc.)
+  • 20.98.165.171 - Des Moines, Iowa (Microsoft Corporation)
+  • 135.237.126.219 - Boydton, Virginia (MICROSOFT)
+  • 40.124.184.7 - San Antonio, Texas (Microsoft Corporation)
+  • 172.234.143.92 - Ashburn, Virginia (Akamai Technologies, Inc.)
+  • 20.65.192.160 - San Antonio, Texas (Microsoft Corporation)
+  • 172.233.183.40 - Miami, Florida (Akamai Technologies, Inc.)
+  • 20.127.195.254 - Boydton, Virginia (Microsoft Corporation)
+  • 40.119.32.47 - San Antonio, Texas (Microsoft Corporation)
+  • 20.29.19.156 - Des Moines, Iowa (Microsoft Corporation)
+  • 20.169.81.226 - Phoenix, Arizona (Microsoft Corporation)
+
+Error API (6 IPs):
+  • 10.255.7.50 - ERROR: private range
+  • 10.200.52.149 - ERROR: private range
+  • 10.200.52.149 - ERROR: private range
+  • 10.122.22.10 - ERROR: private range
+  • 10.122.22.10 - ERROR: private range
+  • 10.122.22.10 - ERROR: private range
+
+Panama (2 IPs):
+  • 200.46.125.168 - Panama City, Provincia de Panamá (Cable Onda)
+  • 200.46.125.168 - Panama City, Provincia de Panamá (Cable Onda)
+
+France (1 IPs):
+  • 216.180.246.170 - Massy, Île-de-France (Internet Utilities NA LLC)

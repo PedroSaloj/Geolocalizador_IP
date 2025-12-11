@@ -1,0 +1,27 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2025-08-27 22:24:45
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 6
+Análisis exitosos: 6
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 3
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+United States (4 IPs):
+  • 98.84.31.88 - Ashburn, Virginia (BellSouth.net Inc.)
+  • 8.8.8.8 - Ashburn, Virginia (Google LLC)
+  • 208.67.222.222 - San Francisco, California (Cisco OpenDNS, LLC)
+  • 185.228.168.9 - Washington, District of Columbia (Daniel Cid)
+
+Australia (1 IPs):
+  • 1.1.1.1 - South Brisbane, Queensland (Cloudflare, Inc)
+
+Cyprus (1 IPs):
+  • 94.140.14.14 - Limassol, Limassol District (AdGuard Software Limited)

@@ -1,0 +1,76 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2025-12-02 10:26:27
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 51
+Análisis exitosos: 51
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 5
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+United States (33 IPs):
+  • 74.207.252.24 - Fremont, California (Akamai Technologies, Inc.)
+  • 198.58.117.211 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 74.207.237.5 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 3.17.206.73 - Dublin, Ohio (Amazon.com, Inc.)
+  • 18.116.239.38 - Dublin, Ohio (Amazon.com, Inc.)
+  • 45.33.28.47 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 172.232.9.106 - Chicago, Illinois (Akamai Technologies, Inc.)
+  • 198.58.117.211 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 3.144.245.14 - Dublin, Ohio (Amazon.com, Inc.)
+  • 74.207.252.24 - Fremont, California (Akamai Technologies, Inc.)
+  • 3.17.72.122 - Dublin, Ohio (Amazon.com, Inc.)
+  • 43.135.159.111 - Santa Clara, California (Shenzhen Tencent Computer Systems Company Limited)
+  • 52.14.202.153 - Dublin, Ohio (Amazon.com, Inc.)
+  • 18.221.100.43 - Dublin, Ohio (Amazon.com, Inc.)
+  • 52.15.76.227 - Dublin, Ohio (Amazon.com, Inc.)
+  • 198.58.117.211 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 198.74.57.47 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 13.59.59.233 - Dublin, Ohio (Amazon.com, Inc.)
+  • 13.59.16.128 - Dublin, Ohio (Amazon.com, Inc.)
+  • 45.56.103.154 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 198.58.117.211 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 13.59.59.233 - Dublin, Ohio (Amazon.com, Inc.)
+  • 18.118.100.31 - Dublin, Ohio (Amazon.com, Inc.)
+  • 172.234.143.92 - Ashburn, Virginia (Akamai Technologies, Inc.)
+  • 3.141.153.201 - Dublin, Ohio (Amazon.com, Inc.)
+  • 3.16.148.58 - Dublin, Ohio (Amazon.com, Inc.)
+  • 18.224.39.133 - Dublin, Ohio (Amazon.com, Inc.)
+  • 3.14.84.197 - Dublin, Ohio (Amazon.com, Inc.)
+  • 18.189.28.87 - Dublin, Ohio (Amazon.com, Inc.)
+  • 3.144.239.16 - Dublin, Ohio (Amazon.com, Inc.)
+  • 74.207.237.5 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 13.59.132.170 - Dublin, Ohio (Amazon.com, Inc.)
+  • 172.232.186.12 - Tukwila, Washington (Akamai Technologies, Inc.)
+
+The Netherlands (9 IPs):
+  • 193.32.162.203 - Amsterdam, North Holland (Unmanaged LTD)
+  • 89.248.163.190 - Amsterdam, North Holland (IP Volume inc)
+  • 45.140.222.62 - Amsterdam, North Holland (IP Volume inc)
+  • 36.255.98.39 - Amsterdam, North Holland (Cyber-Security)
+  • 204.76.203.28 - Eygelshoven, Limburg (Pfcloud UG)
+  • 204.76.203.28 - Eygelshoven, Limburg (Pfcloud UG)
+  • 36.255.98.39 - Amsterdam, North Holland (Cyber-Security)
+  • 36.255.98.39 - Amsterdam, North Holland (Cyber-Security)
+  • 36.255.98.39 - Amsterdam, North Holland (Cyber-Security)
+
+Germany (7 IPs):
+  • 213.209.143.73 - Augsburg, Bavaria (Railnet LLC)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+
+China (1 IPs):
+  • 218.77.64.132 - Hengyang, Hunan (Chinanet)
+
+France (1 IPs):
+  • 196.251.100.150 - Marseille, Provence-Alpes-Côte d'Azur (internet-secuirty)

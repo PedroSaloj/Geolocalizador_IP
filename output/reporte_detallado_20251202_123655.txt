@@ -1,0 +1,106 @@
+================================================================================
+REPORTE DETALLADO DE GEOLOCALIZACIÓN DE IPs
+================================================================================
+Fecha y hora: 2025-12-02 12:36:55
+Total de registros: 10
+
+REGISTRO #001
+---------------
+IP: 44.220.185.228
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #002
+---------------
+IP: 98.80.4.40
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: BellSouth.net Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #003
+---------------
+IP: 98.80.4.124
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: BellSouth.net Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #004
+---------------
+IP: 44.220.185.219
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #005
+---------------
+IP: 44.220.188.250
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #006
+---------------
+IP: 18.97.19.196
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #007
+---------------
+IP: 44.220.185.148
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #008
+---------------
+IP: 139.144.52.241
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #009
+---------------
+IP: 44.220.185.224
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #010
+---------------
+IP: 44.220.185.253
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+

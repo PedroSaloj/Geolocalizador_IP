@@ -1,0 +1,656 @@
+================================================================================
+REPORTE DETALLADO DE GEOLOCALIZACIÓN DE IPs
+================================================================================
+Fecha y hora: 2025-12-04 14:47:18
+Total de registros: 65
+
+REGISTRO #001
+---------------
+IP: 104.237.151.205
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #002
+---------------
+IP: 128.203.201.204
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Des Moines
+Región: Iowa (IA)
+ISP: MICROSOFT
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #003
+---------------
+IP: 135.237.126.219
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Boydton
+Región: Virginia (VA)
+ISP: MICROSOFT
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #004
+---------------
+IP: 138.91.107.7
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Boydton
+Región: Virginia (VA)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #005
+---------------
+IP: 150.107.38.251
+Estado: ÉXITO
+País: Hong Kong (HK)
+Ciudad: Cheung Sha Wan
+Región: Sham Shui Po District (KSS)
+ISP: UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS: AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+
+REGISTRO #006
+---------------
+IP: 156.229.16.142
+Estado: ÉXITO
+País: Russia (RU)
+Ciudad: Moscow
+Región: Moscow (MOW)
+ISP: UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS: AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+
+REGISTRO #007
+---------------
+IP: 172.202.117.124
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Des Moines
+Región: Iowa (IA)
+ISP: Microsoft
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #008
+---------------
+IP: 172.212.224.104
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Des Moines
+Región: Iowa (IA)
+ISP: MICROSOFT
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #009
+---------------
+IP: 172.232.188.177
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Tukwila
+Región: Washington (WA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #010
+---------------
+IP: 172.233.183.40
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Miami
+Región: Florida (FL)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #011
+---------------
+IP: 172.233.195.143
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #012
+---------------
+IP: 172.234.143.92
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #013
+---------------
+IP: 172.234.207.202
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Chicago
+Región: Illinois (IL)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #014
+---------------
+IP: 172.234.218.10
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Chicago
+Región: Illinois (IL)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #015
+---------------
+IP: 18.97.19.155
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #016
+---------------
+IP: 18.97.19.173
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #017
+---------------
+IP: 18.97.19.179
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #018
+---------------
+IP: 18.97.19.219
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #019
+---------------
+IP: 18.97.26.124
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #020
+---------------
+IP: 18.97.26.50
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #021
+---------------
+IP: 18.97.26.89
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #022
+---------------
+IP: 18.97.5.123
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #023
+---------------
+IP: 18.97.5.35
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #024
+---------------
+IP: 18.97.5.36
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #025
+---------------
+IP: 18.97.5.38
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #026
+---------------
+IP: 18.97.5.51
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #027
+---------------
+IP: 20.127.195.254
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Boydton
+Región: Virginia (VA)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #028
+---------------
+IP: 20.169.104.255
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Phoenix
+Región: Arizona (AZ)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #029
+---------------
+IP: 20.169.50.188
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Phoenix
+Región: Arizona (AZ)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #030
+---------------
+IP: 20.169.81.226
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Phoenix
+Región: Arizona (AZ)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #031
+---------------
+IP: 20.29.19.156
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Des Moines
+Región: Iowa (IA)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #032
+---------------
+IP: 20.42.92.153
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Boydton
+Región: Virginia (VA)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #033
+---------------
+IP: 20.55.24.39
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Boydton
+Región: Virginia (VA)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #034
+---------------
+IP: 20.64.105.168
+Estado: ÉXITO
+País: United States (US)
+Ciudad: San Antonio
+Región: Texas (TX)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #035
+---------------
+IP: 20.65.192.160
+Estado: ÉXITO
+País: United States (US)
+Ciudad: San Antonio
+Región: Texas (TX)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #036
+---------------
+IP: 20.65.192.214
+Estado: ÉXITO
+País: United States (US)
+Ciudad: San Antonio
+Región: Texas (TX)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #037
+---------------
+IP: 20.65.193.94
+Estado: ÉXITO
+País: United States (US)
+Ciudad: San Antonio
+Región: Texas (TX)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #038
+---------------
+IP: 20.98.165.171
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Des Moines
+Región: Iowa (IA)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #039
+---------------
+IP: 202.109.241.6
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Fuzhou
+Región: Fujian (FJ)
+ISP: Chinanet
+AS: AS4134 CHINANET-BACKBONE
+
+REGISTRO #040
+---------------
+IP: 216.180.246.170
+Estado: ÉXITO
+País: France (FR)
+Ciudad: Massy
+Región: Île-de-France (IDF)
+ISP: Internet Utilities NA LLC
+AS: AS396982 Google LLC
+
+REGISTRO #041
+---------------
+IP: 40.119.32.47
+Estado: ÉXITO
+País: United States (US)
+Ciudad: San Antonio
+Región: Texas (TX)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #042
+---------------
+IP: 40.124.173.16
+Estado: ÉXITO
+País: United States (US)
+Ciudad: San Antonio
+Región: Texas (TX)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #043
+---------------
+IP: 40.124.184.7
+Estado: ÉXITO
+País: United States (US)
+Ciudad: San Antonio
+Región: Texas (TX)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #044
+---------------
+IP: 44.220.185.108
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #045
+---------------
+IP: 44.220.185.116
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #046
+---------------
+IP: 44.220.185.204
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #047
+---------------
+IP: 44.220.185.223
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #048
+---------------
+IP: 44.220.185.247
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #049
+---------------
+IP: 44.220.185.37
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #050
+---------------
+IP: 44.220.188.111
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #051
+---------------
+IP: 44.220.188.135
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #052
+---------------
+IP: 44.220.188.139
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #053
+---------------
+IP: 44.220.188.182
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #054
+---------------
+IP: 44.220.188.201
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #055
+---------------
+IP: 44.220.188.208
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #056
+---------------
+IP: 44.220.188.29
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #057
+---------------
+IP: 45.33.28.47
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #058
+---------------
+IP: 45.79.102.191
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #059
+---------------
+IP: 45.79.190.208
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #060
+---------------
+IP: 66.175.208.166
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #061
+---------------
+IP: 69.164.213.157
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #062
+---------------
+IP: 97.107.140.120
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #063
+---------------
+IP: 98.80.4.13
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: BellSouth.net Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #064
+---------------
+IP: 98.80.4.31
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: BellSouth.net Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #065
+---------------
+IP: 98.80.4.95
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: BellSouth.net Inc.
+AS: AS14618 Amazon.com, Inc.
+

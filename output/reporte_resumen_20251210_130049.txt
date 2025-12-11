@@ -1,0 +1,35 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2025-12-10 13:00:49
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 16
+Análisis exitosos: 16
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 2
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+United States (14 IPs):
+  • 192.159.99.95 - Brandon, Mississippi (1337 Services GmbH)
+  • 167.172.201.233 - Santa Clara, California (DigitalOcean, LLC)
+  • 137.184.155.211 - North Bergen, New Jersey (DigitalOcean, LLC)
+  • 134.209.48.217 - Santa Clara, California (DigitalOcean, LLC)
+  • 68.183.167.254 - Santa Clara, California (DigitalOcean, LLC)
+  • 142.93.83.20 - Santa Clara, California (DigitalOcean, LLC)
+  • 139.177.206.65 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 67.205.186.154 - North Bergen, New Jersey (DigitalOcean, LLC)
+  • 192.159.99.95 - Brandon, Mississippi (1337 Services GmbH)
+  • 173.255.249.120 - Fremont, California (Akamai Technologies, Inc.)
+  • 96.126.101.48 - Fremont, California (Akamai Technologies, Inc.)
+  • 45.79.115.251 - Fremont, California (Akamai Technologies, Inc.)
+  • 192.159.99.95 - Brandon, Mississippi (1337 Services GmbH)
+  • 173.255.221.205 - Fremont, California (Akamai Technologies, Inc.)
+
+Canada (2 IPs):
+  • 52.233.62.220 - Toronto, Ontario (Microsoft Corporation)
+  • 4.206.153.235 - Toronto, Ontario (Microsoft Corporation)

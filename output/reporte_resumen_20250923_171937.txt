@@ -1,0 +1,185 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2025-09-23 17:19:37
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 102
+Análisis exitosos: 101
+Análisis fallidos: 1
+Tasa de éxito: 99.0%
+Países únicos encontrados: 33
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+China (15 IPs):
+  • 116.148.226.140 - Jinrongjie, Beijing (China Unicom CHINA169 Network)
+  • 115.190.120.198 - Haidian, Beijing (Beijing Volcano Engine Technology Co., Ltd.)
+  • 119.187.164.226 - Jinan, Shandong (CNC Group CHINA169 Shandong Province Network)
+  • 120.203.13.75 - Guangzhou, Guangdong (China Mobile communications corporation)
+  • 180.76.61.133 - Beijing, Beijing (Beijing Baidu Netcom Science and Technology Co., Ltd.)
+  • 139.198.169.10 - Longtan, Beijing (Yunify Technologies Inc)
+  • 183.245.9.13 - Hangzhou, Zhejiang (China Mobile Communications Corporation)
+  • 61.130.162.246 - Hangzhou, Zhejiang (Chinanet)
+  • 14.103.183.21 - Beijing, Beijing (BITNET)
+  • 58.251.251.225 - Guangzhou, Guangdong (CNC Group CHINA169 Guangdong Province Network)
+  • 27.37.68.185 - Dongguan, Guangdong (China Unicom Guangdong Province Network)
+  • 8.154.1.148 - Hangzhou, Zhejiang (Hangzhou Alibaba Advertising Co., Ltd.)
+  • 43.248.139.251 - Zhenjiang, Jiangsu (Chinanet Jiangsu)
+  • 14.29.170.243 - Shenzhen, Guangdong (Chinanet)
+  • 59.34.214.230 - Guangzhou, Guangdong (Chinanet)
+
+Germany (11 IPs):
+  • 139.19.117.130 - Saarbrücken, Saarland (Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.)
+  • 139.19.117.129 - Saarbrücken, Saarland (Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.)
+  • 176.65.148.27 - Hauzenberg, Bavaria (Pfcloud UG)
+  • 89.168.115.19 - Frankfurt am Main, Hesse (Oracle Corporation)
+  • 64.226.115.1 - Frankfurt am Main, Hesse (DigitalOcean, LLC)
+  • 43.165.61.87 - Frankfurt am Main, Hesse (Shenzhen Tencent Computer Systems Company Limited)
+  • 134.122.95.85 - Frankfurt am Main, Hesse (DigitalOcean, LLC)
+  • 176.65.148.214 - Hauzenberg, Bavaria (Pfcloud UG)
+  • 196.251.83.136 - Frankfurt am Main, Hesse (cheapy.host LLC)
+  • 217.86.134.147 - Teltow, Brandenburg (Deutsche Telekom AG)
+  • 150.241.115.7 - Frankfurt am Main, Hesse (DpkgSoft International Limited)
+
+United States (11 IPs):
+  • 20.81.137.40 - Boydton, Virginia (Microsoft Corporation)
+  • 198.55.98.151 - Los Angeles, California (HostPapa)
+  • 198.24.79.245 - Columbia, South Carolina (Spectrum)
+  • 23.126.88.146 - Baton Rouge, Louisiana (AT&T Enterprises, LLC)
+  • 209.146.116.67 - Los Angeles, California (Easy Link LLC)
+  • 96.43.136.242 - Kansas City, Missouri (Joe's Datacenter, LLC)
+  • 209.146.116.172 - Los Angeles, California (Easy Link LLC)
+  • 68.71.132.113 - Alpharetta, Georgia (Handy Networks, LLC)
+  • 157.245.209.175 - Clifton, New Jersey (DigitalOcean, LLC)
+  • 68.69.186.226 - Kansas City, Missouri (DediOutlet, LLC)
+  • 96.66.113.214 - Memphis, Tennessee (Comcast Cable Communications, LLC)
+
+Russia (7 IPs):
+  • 45.135.232.92 - St Petersburg, St.-Petersburg (Proton66 OOO)
+  • 45.135.232.177 - St Petersburg, St.-Petersburg (Proton66 OOO)
+  • 45.134.26.79 - St Petersburg, St.-Petersburg (Proton66 OOO)
+  • 45.140.17.124 - St Petersburg, St.-Petersburg (Proton66 OOO)
+  • 95.105.56.83 - Sterlitamak, Bashkortostan Republic (JSC "Ufanet")
+  • 188.120.235.147 - Novoivanovskoye, Moscow Oblast (JSC IOT)
+  • 77.37.196.84 - Moscow, Moscow (NCNET)
+
+The Netherlands (6 IPs):
+  • 185.156.73.233 - Amsterdam, North Holland (FOP Dmytro Nedilskyi)
+  • 87.120.191.13 - Amsterdam, North Holland (VPSVAULT.HOST LTD)
+  • 196.251.87.175 - Amsterdam, North Holland (cheapy.host LLC)
+  • 196.251.86.195 - Amsterdam, North Holland (cheapy.host LLC)
+  • 204.76.203.233 - Eygelshoven, Limburg (Pfcloud UG)
+  • 64.227.78.218 - Amsterdam, North Holland (DigitalOcean, LLC)
+
+Singapore (6 IPs):
+  • 45.78.196.179 - Singapore, North West (Byteplus Pte. Ltd.)
+  • 45.78.192.81 - Singapore, North West (Byteplus Pte. Ltd.)
+  • 45.78.192.83 - Singapore, North West (Byteplus Pte. Ltd.)
+  • 45.78.193.116 - Singapore, North West (Byteplus Pte. Ltd.)
+  • 45.78.192.92 - Singapore, North West (Byteplus Pte. Ltd.)
+  • 68.183.184.255 - Singapore, South West (DigitalOcean, LLC)
+
+Bulgaria (4 IPs):
+  • 80.94.95.15 - Sofia, Sofia-Capital (SS-Net)
+  • 80.94.95.112 - Sofia, Sofia-Capital (SS-Net)
+  • 80.94.95.116 - Sofia, Sofia-Capital (SS-Net)
+  • 80.94.95.115 - Sofia, Sofia-Capital (SS-Net)
+
+Vietnam (4 IPs):
+  • 171.244.40.158 - Hanoi, Hanoi (Viettel Corporation)
+  • 171.244.201.188 - Hanoi, Hanoi (Viettel Corporation)
+  • 118.69.82.76 - Ho Chi Minh City, Ho Chi Minh (FPT Telecom Company)
+  • 14.234.148.68 - Ho Chi Minh City, Ho Chi Minh (VNPT)
+
+South Korea (4 IPs):
+  • 115.94.43.251 - Yeonje-gu, Busan (LG DACOM Corporation)
+  • 119.203.11.243 - Seo-gu, Daejeon (Korea Telecom)
+  • 125.132.78.181 - Bundang-gu, Gyeonggi-do (Korea Telecom)
+  • 220.95.110.183 - Suyeong-gu, Busan (Korea Telecom)
+
+Brazil (4 IPs):
+  • 179.104.69.210 - Nova Serrana, Minas Gerais (ALGAR TELECOM S/A)
+  • 186.236.131.207 - Londrina, Paraná (SERCOMTEL S/A TELECOMUNICACOES)
+  • 187.18.103.211 - Londrina, Paraná (SERCOMTEL S/A TELECOMUNICACOES)
+  • 187.36.103.200 - Campo Grande, Mato Grosso do Sul (Claro NXT Telecomunicacoes Ltda)
+
+India (3 IPs):
+  • 122.184.91.182 - New Delhi, National Capital Territory of Delhi (Bharti Airtel Limited)
+  • 125.19.224.182 - Bengaluru, Karnataka (BHARTI)
+  • 115.187.39.14 - Kolkata, West Bengal (Alliance Broadband Services)
+
+Moldova (2 IPs):
+  • 194.0.234.19 - Chisinau, Chișinău Municipality (Skynet Network LTD)
+  • 194.0.234.93 - Chisinau, Chișinău Municipality (Skynet Network LTD)
+
+Hong Kong (2 IPs):
+  • 152.32.210.227 - Hong Kong, Kowloon (UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED)
+  • 47.82.121.171 - Hong Kong, Kowloon (Alibaba (US) Technology Co., Ltd.)
+
+United Kingdom (2 IPs):
+  • 195.96.138.89 - Luton, England (ssd networks limited)
+  • 78.153.140.19 - London, England (HOSTGLOBAL.PLUS LTD)
+
+France (2 IPs):
+  • 176.136.30.178 - Poissy, Île-de-France (BOUYGUES Telecom)
+  • 193.252.49.75 - Sagriès, Occitanie (Orange)
+
+Afghanistan (1 IPs):
+  • 180.94.86.66 - Kabul, Kabul (Government Communications Network)
+
+Sweden (1 IPs):
+  • 147.28.72.145 - Huddinge, Stockholm County (Bredband2 Stockholms Stadsnaet AB)
+
+Bangladesh (1 IPs):
+  • 203.83.163.10 - Dhaka, Dhaka Division (Grameen Cybernet)
+
+Error de conexión (1 IPs):
+  • 172.16.8.180 - ERROR: Conexión: [Errno 11001] getaddrinfo failed
+
+Mexico (1 IPs):
+  • 187.188.160.251 - La Cañada, Querétaro (Total Play Telecomunicaciones SA De CV)
+
+Thailand (1 IPs):
+  • 182.52.24.56 - Bangkok, Bangkok (TOT Public Company Limited)
+
+Ecuador (1 IPs):
+  • 186.3.194.168 - Guayaquil, Guayas (Telconet S.A)
+
+Dominican Republic (1 IPs):
+  • 186.6.189.127 - Santo Domingo Este, Santo Domingo Province (Compañía Dominicana de Teléfonos S. A.)
+
+Colombia (1 IPs):
+  • 186.81.6.226 - Santiago de Cali, Valle del Cauca Department (Telmex Colombia S.A.)
+
+Pakistan (1 IPs):
+  • 137.59.224.11 - Faisalabad, Punjab (Cyber Internet Services Pakistan)
+
+Romania (1 IPs):
+  • 37.202.231.95 - Ploieşti, Prahova (Fanavaran Mehr Vatan Tehran Server Group LLC)
+
+Taiwan (1 IPs):
+  • 36.224.33.78 - Taipei, Taipei City (Chunghwa Telecom Co., Ltd.)
+
+Kazakhstan (1 IPs):
+  • 93.185.74.131 - Astana, Astana (JSC "KazTransCom")
+
+Greece (1 IPs):
+  • 213.108.89.114 - Thessaloniki, Central Macedonia (HCN-Cable-Networks Provider-IP)
+
+Indonesia (1 IPs):
+  • 36.92.122.5 - Jakarta, Jakarta (PT. Telekomunikasi Indonesia)
+
+Philippines (1 IPs):
+  • 112.198.196.122 - San Juan, Central Luzon (Globe Telecom)
+
+Japan (1 IPs):
+  • 153.130.241.153 - Kyoto, Kyoto (NTT Communications Corporation)
+
+Argentina (1 IPs):
+  • 200.85.178.204 - Neuquén, Neuquen (Davitel S.A.)
+
+Zimbabwe (1 IPs):
+  • 206.123.145.25 - Harare, Harare (TELCHAK GOLD VENTURES (PRIVATE) LIMITED)

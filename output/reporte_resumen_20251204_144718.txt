@@ -1,0 +1,90 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2025-12-04 14:47:18
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 65
+Análisis exitosos: 65
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 5
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+United States (61 IPs):
+  • 104.237.151.205 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 128.203.201.204 - Des Moines, Iowa (MICROSOFT)
+  • 135.237.126.219 - Boydton, Virginia (MICROSOFT)
+  • 138.91.107.7 - Boydton, Virginia (Microsoft Corporation)
+  • 172.202.117.124 - Des Moines, Iowa (Microsoft)
+  • 172.212.224.104 - Des Moines, Iowa (MICROSOFT)
+  • 172.232.188.177 - Tukwila, Washington (Akamai Technologies, Inc.)
+  • 172.233.183.40 - Miami, Florida (Akamai Technologies, Inc.)
+  • 172.233.195.143 - Ashburn, Virginia (Akamai Technologies, Inc.)
+  • 172.234.143.92 - Ashburn, Virginia (Akamai Technologies, Inc.)
+  • 172.234.207.202 - Chicago, Illinois (Akamai Technologies, Inc.)
+  • 172.234.218.10 - Chicago, Illinois (Akamai Technologies, Inc.)
+  • 18.97.19.155 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.19.173 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.19.179 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.19.219 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.26.124 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.26.50 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.26.89 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.5.123 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.5.35 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.5.36 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.5.38 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.5.51 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 20.127.195.254 - Boydton, Virginia (Microsoft Corporation)
+  • 20.169.104.255 - Phoenix, Arizona (Microsoft Corporation)
+  • 20.169.50.188 - Phoenix, Arizona (Microsoft Corporation)
+  • 20.169.81.226 - Phoenix, Arizona (Microsoft Corporation)
+  • 20.29.19.156 - Des Moines, Iowa (Microsoft Corporation)
+  • 20.42.92.153 - Boydton, Virginia (Microsoft Corporation)
+  • 20.55.24.39 - Boydton, Virginia (Microsoft Corporation)
+  • 20.64.105.168 - San Antonio, Texas (Microsoft Corporation)
+  • 20.65.192.160 - San Antonio, Texas (Microsoft Corporation)
+  • 20.65.192.214 - San Antonio, Texas (Microsoft Corporation)
+  • 20.65.193.94 - San Antonio, Texas (Microsoft Corporation)
+  • 20.98.165.171 - Des Moines, Iowa (Microsoft Corporation)
+  • 40.119.32.47 - San Antonio, Texas (Microsoft Corporation)
+  • 40.124.173.16 - San Antonio, Texas (Microsoft Corporation)
+  • 40.124.184.7 - San Antonio, Texas (Microsoft Corporation)
+  • 44.220.185.108 - Ashburn, Virginia (Amazon.com)
+  • 44.220.185.116 - Ashburn, Virginia (Amazon.com)
+  • 44.220.185.204 - Ashburn, Virginia (Amazon.com)
+  • 44.220.185.223 - Ashburn, Virginia (Amazon.com)
+  • 44.220.185.247 - Ashburn, Virginia (Amazon.com)
+  • 44.220.185.37 - Ashburn, Virginia (Amazon.com)
+  • 44.220.188.111 - Ashburn, Virginia (Amazon.com)
+  • 44.220.188.135 - Ashburn, Virginia (Amazon.com)
+  • 44.220.188.139 - Ashburn, Virginia (Amazon.com)
+  • 44.220.188.182 - Ashburn, Virginia (Amazon.com)
+  • 44.220.188.201 - Ashburn, Virginia (Amazon.com)
+  • 44.220.188.208 - Ashburn, Virginia (Amazon.com)
+  • 44.220.188.29 - Ashburn, Virginia (Amazon.com)
+  • 45.33.28.47 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 45.79.102.191 - Fremont, California (Akamai Technologies, Inc.)
+  • 45.79.190.208 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 66.175.208.166 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 69.164.213.157 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 97.107.140.120 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 98.80.4.13 - Ashburn, Virginia (BellSouth.net Inc.)
+  • 98.80.4.31 - Ashburn, Virginia (BellSouth.net Inc.)
+  • 98.80.4.95 - Ashburn, Virginia (BellSouth.net Inc.)
+
+Hong Kong (1 IPs):
+  • 150.107.38.251 - Cheung Sha Wan, Sham Shui Po District (UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED)
+
+Russia (1 IPs):
+  • 156.229.16.142 - Moscow, Moscow (UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED)
+
+China (1 IPs):
+  • 202.109.241.6 - Fuzhou, Fujian (Chinanet)
+
+France (1 IPs):
+  • 216.180.246.170 - Massy, Île-de-France (Internet Utilities NA LLC)

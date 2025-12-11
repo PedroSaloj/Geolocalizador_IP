@@ -1,0 +1,222 @@
+================================================================================
+REPORTE DETALLADO DE GEOLOCALIZACIÓN DE IPs
+================================================================================
+Fecha y hora: 2025-11-07 13:10:12
+Total de registros: 22
+
+REGISTRO #001
+---------------
+IP: 194.165.16.71
+Estado: ÉXITO
+País: Lithuania (LT)
+Ciudad: Kaunas
+Región: Kaunas (KU)
+ISP: Flyservers S.A.
+AS: AS48721 Flyservers S.A.
+
+REGISTRO #002
+---------------
+IP: 45.153.34.156
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Eygelshoven
+Región: Limburg (LI)
+ISP: Pfcloud UG
+AS: AS51396 Pfcloud UG
+
+REGISTRO #003
+---------------
+IP: 165.227.99.174
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Clifton
+Región: New Jersey (NJ)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #004
+---------------
+IP: 185.220.101.182
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Brandenburg
+Región: Brandenburg (BB)
+ISP: Stiftung Erneuerbare Freiheit
+AS: AS60729 Stiftung Erneuerbare Freiheit
+
+REGISTRO #005
+---------------
+IP: 139.144.52.241
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #006
+---------------
+IP: 51.81.155.131
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Hillsboro
+Región: Oregon (OR)
+ISP: OVH SAS
+AS: AS16276 OVH SAS
+
+REGISTRO #007
+---------------
+IP: 44.220.185.186
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #008
+---------------
+IP: 44.220.185.172
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #009
+---------------
+IP: 18.97.26.73
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #010
+---------------
+IP: 44.220.188.205
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #011
+---------------
+IP: 18.97.5.75
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #012
+---------------
+IP: 44.220.185.179
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #013
+---------------
+IP: 18.97.5.84
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #014
+---------------
+IP: 44.220.188.112
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #015
+---------------
+IP: 78.153.140.151
+Estado: ÉXITO
+País: United Kingdom (GB)
+Ciudad: City of London
+Región: England (ENG)
+ISP: HOSTGLOBAL.PLUS LTD
+AS: AS202306 HOSTGLOBAL.PLUS LTD
+
+REGISTRO #016
+---------------
+IP: 18.97.26.11
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #017
+---------------
+IP: 45.148.10.174
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: Techoff SRV Limited
+AS: AS48090 TECHOFF SRV LIMITED
+
+REGISTRO #018
+---------------
+IP: 78.153.140.224
+Estado: ÉXITO
+País: United Kingdom (GB)
+Ciudad: City of London
+Región: England (ENG)
+ISP: HOSTGLOBAL.PLUS LTD
+AS: AS202306 HOSTGLOBAL.PLUS LTD
+
+REGISTRO #019
+---------------
+IP: 18.97.19.230
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #020
+---------------
+IP: 142.93.5.181
+Estado: ÉXITO
+País: United States (US)
+Ciudad: North Bergen
+Región: New Jersey (NJ)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #021
+---------------
+IP: 10.244.134.95
+Estado: ERROR
+Error: private range
+
+REGISTRO #022
+---------------
+IP: 190.2.7.57
+Estado: ÉXITO
+País: Argentina (AR)
+Ciudad: Buenos Aires
+Región: Buenos Aires F.D. (C)
+ISP: NSS S.A.
+AS: AS16814 NSS S.A.
+

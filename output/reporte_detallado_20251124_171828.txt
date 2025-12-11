@@ -1,0 +1,86 @@
+================================================================================
+REPORTE DETALLADO DE GEOLOCALIZACIÓN DE IPs
+================================================================================
+Fecha y hora: 2025-11-24 17:18:28
+Total de registros: 8
+
+REGISTRO #001
+---------------
+IP: 18.97.19.172
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #002
+---------------
+IP: 18.97.19.143
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #003
+---------------
+IP: 18.97.5.68
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #004
+---------------
+IP: 44.220.185.204
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #005
+---------------
+IP: 98.80.4.13
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: BellSouth.net Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #006
+---------------
+IP: 44.220.188.60
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #007
+---------------
+IP: 98.80.4.25
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: BellSouth.net Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #008
+---------------
+IP: 18.97.19.230
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+

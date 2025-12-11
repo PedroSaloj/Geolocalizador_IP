@@ -1,0 +1,51 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2025-11-07 13:10:12
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 22
+Análisis exitosos: 21
+Análisis fallidos: 1
+Tasa de éxito: 95.5%
+Países únicos encontrados: 6
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+United States (14 IPs):
+  • 165.227.99.174 - Clifton, New Jersey (DigitalOcean, LLC)
+  • 139.144.52.241 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 51.81.155.131 - Hillsboro, Oregon (OVH SAS)
+  • 44.220.185.186 - Ashburn, Virginia (Amazon.com)
+  • 44.220.185.172 - Ashburn, Virginia (Amazon.com)
+  • 18.97.26.73 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 44.220.188.205 - Ashburn, Virginia (Amazon.com)
+  • 18.97.5.75 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 44.220.185.179 - Ashburn, Virginia (Amazon.com)
+  • 18.97.5.84 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 44.220.188.112 - Ashburn, Virginia (Amazon.com)
+  • 18.97.26.11 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.19.230 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 142.93.5.181 - North Bergen, New Jersey (DigitalOcean, LLC)
+
+The Netherlands (2 IPs):
+  • 45.153.34.156 - Eygelshoven, Limburg (Pfcloud UG)
+  • 45.148.10.174 - Amsterdam, North Holland (Techoff SRV Limited)
+
+United Kingdom (2 IPs):
+  • 78.153.140.151 - City of London, England (HOSTGLOBAL.PLUS LTD)
+  • 78.153.140.224 - City of London, England (HOSTGLOBAL.PLUS LTD)
+
+Lithuania (1 IPs):
+  • 194.165.16.71 - Kaunas, Kaunas (Flyservers S.A.)
+
+Germany (1 IPs):
+  • 185.220.101.182 - Brandenburg, Brandenburg (Stiftung Erneuerbare Freiheit)
+
+Error API (1 IPs):
+  • 10.244.134.95 - ERROR: private range
+
+Argentina (1 IPs):
+  • 190.2.7.57 - Buenos Aires, Buenos Aires F.D. (NSS S.A.)

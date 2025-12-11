@@ -1,0 +1,66 @@
+================================================================================
+REPORTE DETALLADO DE GEOLOCALIZACIÓN DE IPs
+================================================================================
+Fecha y hora: 2025-12-11 10:10:10
+Total de registros: 6
+
+REGISTRO #001
+---------------
+IP: 98.84.31.88
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: BellSouth.net Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #002
+---------------
+IP: 8.8.8.8
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Google LLC
+AS: AS15169 Google LLC
+
+REGISTRO #003
+---------------
+IP: 1.1.1.1
+Estado: ÉXITO
+País: Hong Kong (HK)
+Ciudad: Hong Kong
+Región: Central and Western District (HCW)
+ISP: Cloudflare, Inc
+AS: AS13335 Cloudflare, Inc.
+
+REGISTRO #004
+---------------
+IP: 208.67.222.222
+Estado: ÉXITO
+País: United States (US)
+Ciudad: San Francisco
+Región: California (CA)
+ISP: Cisco OpenDNS, LLC
+AS: AS36692 Cisco OpenDNS, LLC
+
+REGISTRO #005
+---------------
+IP: 185.228.168.9
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Washington
+Región: District of Columbia (DC)
+ISP: Daniel Cid
+AS: AS205157 Daniel Cid
+
+REGISTRO #006
+---------------
+IP: 94.140.14.14
+Estado: ÉXITO
+País: Cyprus (CY)
+Ciudad: Limassol
+Región: Limassol District (02)
+ISP: AdGuard Software Limited
+AS: AS212772 AdGuard Software Limited
+

@@ -1,0 +1,49 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2025-12-10 09:35:44
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 24
+Análisis exitosos: 24
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 5
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+United States (19 IPs):
+  • 134.209.48.217 - Santa Clara, California (DigitalOcean, LLC)
+  • 137.184.155.211 - North Bergen, New Jersey (DigitalOcean, LLC)
+  • 139.177.206.65 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 142.93.83.20 - Santa Clara, California (DigitalOcean, LLC)
+  • 142.93.84.213 - Santa Clara, California (DigitalOcean, LLC)
+  • 165.227.82.204 - North Bergen, New Jersey (DigitalOcean, LLC)
+  • 167.172.201.233 - Santa Clara, California (DigitalOcean, LLC)
+  • 173.255.221.205 - Fremont, California (Akamai Technologies, Inc.)
+  • 173.255.249.120 - Fremont, California (Akamai Technologies, Inc.)
+  • 192.159.99.95 - Brandon, Mississippi (1337 Services GmbH)
+  • 193.26.115.195 - Miami, Florida (ReliableSite.Net LLC)
+  • 198.199.69.186 - North Bergen, New Jersey (DigitalOcean, LLC)
+  • 23.92.30.91 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 37.19.197.228 - Weehawken, New Jersey (Datacamp Limited)
+  • 45.79.115.251 - Fremont, California (Akamai Technologies, Inc.)
+  • 45.79.150.193 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 67.205.186.154 - North Bergen, New Jersey (DigitalOcean, LLC)
+  • 68.183.167.254 - Santa Clara, California (DigitalOcean, LLC)
+  • 96.126.101.48 - Fremont, California (Akamai Technologies, Inc.)
+
+Canada (2 IPs):
+  • 4.206.153.235 - Toronto, Ontario (Microsoft Corporation)
+  • 52.233.62.220 - Toronto, Ontario (Microsoft Corporation)
+
+Moldova (1 IPs):
+  • 141.98.82.26 - Chisinau, Chișinău Municipality (Flyservers S.A.)
+
+Germany (1 IPs):
+  • 45.135.194.32 - Langen, Hesse (Pfcloud UG)
+
+Bulgaria (1 IPs):
+  • 79.124.40.174 - Sopot, Plovdiv (Tamatiya EOOD)

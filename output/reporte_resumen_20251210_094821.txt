@@ -1,0 +1,85 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2025-12-10 09:48:21
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 40
+Análisis exitosos: 40
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 15
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+China (10 IPs):
+  • 106.14.221.233 - Shanghai, Shanghai (Hangzhou Alibaba Advertising Co)
+  • 106.15.203.206 - Shanghai, Shanghai (Alibaba (US) Technology Co)
+  • 113.141.70.64 - Xincheng, Shaanxi (CHINANET SHAANXI province Cloud Base network)
+  • 115.190.119.177 - Haidian, Beijing (Beijing Volcano Engine Technology Co., Ltd.)
+  • 117.50.192.225 - Beijing, Beijing (UCLOUD)
+  • 183.236.49.5 - Guangzhou, Guangdong (China Mobile Communications Corporation)
+  • 192.144.190.216 - Beijing, Beijing (Shenzhen Tencent Computer Systems Company Limited)
+  • 39.103.62.164 - Beijing, Beijing (Hangzhou Alibaba Advertising Co)
+  • 39.99.148.147 - Beijing, Beijing (Hangzhou Alibaba Advertising Co)
+  • 8.135.237.87 - Shenzhen, Guangdong (Hangzhou Alibaba Advertising Co., Ltd.)
+
+United States (8 IPs):
+  • 3.87.34.222 - Ashburn, Virginia (Amazon Technologies Inc.)
+  • 3.94.186.199 - Ashburn, Virginia (Amazon Technologies Inc.)
+  • 34.228.198.34 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 35.174.173.167 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 44.203.171.113 - Ashburn, Virginia (Amazon.com)
+  • 54.196.33.20 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 64.23.249.58 - Santa Clara, California (DigitalOcean, LLC)
+  • 98.93.83.253 - Ashburn, Virginia (AT&T Corp.)
+
+Hong Kong (7 IPs):
+  • 152.32.240.168 - Hong Kong, Kowloon (UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED)
+  • 45.142.154.10 - Hong Kong, Kowloon (Agotoz Pte. Ltd.)
+  • 47.242.111.161 - Hong Kong, Central and Western District (Alibaba.com LLC)
+  • 47.242.190.86 - Hong Kong, Central and Western District (Alibaba.com LLC)
+  • 47.243.13.66 - Hong Kong, Kowloon (Alibaba Cloud LLC)
+  • 47.243.227.167 - Hong Kong, Kowloon (Alibaba Cloud LLC)
+  • 8.218.160.83 - Hong Kong, Kowloon (Alibaba (US) Technology Co., Ltd.)
+
+The Netherlands (2 IPs):
+  • 167.99.222.32 - Amsterdam, North Holland (DigitalOcean, LLC)
+  • 64.225.74.156 - Amsterdam, North Holland (DigitalOcean, LLC)
+
+Canada (2 IPs):
+  • 192.171.62.226 - Unionville, Ontario (TekSavvy Solutions, Inc.)
+  • 51.222.50.114 - Montreal, Quebec (OVH SAS)
+
+Germany (2 IPs):
+  • 209.38.226.254 - Frankfurt am Main, Hesse (DigitalOcean, LLC)
+  • 45.132.1.213 - Frankfurt Am Main, Hesse (Miglovets Egor Andreevich)
+
+Indonesia (1 IPs):
+  • 103.67.244.227 - Jakarta, Jakarta (PT Deneva)
+
+Kazakhstan (1 IPs):
+  • 178.20.210.151 - Būlaevo, North Kazakhstan (Shereverov Marat Ahmedovich)
+
+Uzbekistan (1 IPs):
+  • 185.191.141.55 - Tashkent, Tashkent (Best Internet Solution XK)
+
+Brazil (1 IPs):
+  • 191.13.136.179 - Americana, São Paulo (Vivo)
+
+Moldova (1 IPs):
+  • 194.0.234.20 - Chisinau, Chișinău Municipality (Skynet Network LTD)
+
+India (1 IPs):
+  • 35.200.201.144 - Mumbai, Maharashtra (Google LLC)
+
+Japan (1 IPs):
+  • 43.165.186.119 - Tokyo, Tokyo (Shenzhen Tencent Computer Systems Company Limited)
+
+Azerbaijan (1 IPs):
+  • 46.32.163.219 - Baku, Baku City (EUROSEL)
+
+Singapore (1 IPs):
+  • 8.222.186.193 - Singapore, North West (Alibaba (US) Technology Co., Ltd.)

@@ -1,0 +1,144 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2025-08-27 22:47:45
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 115
+Análisis exitosos: 115
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 7
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+United States (54 IPs):
+  • 212.18.104.107 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.108 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.111 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.21 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.22 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.25 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.33 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.34 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.36 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.39 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.42 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.49 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.53 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.60 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.61 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.69 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.70 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.74 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.77 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.79 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.80 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.84 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.85 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 212.18.104.90 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+  • 5.181.3.100 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.101 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.102 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.105 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.106 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.107 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.40 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.45 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.46 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.68 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.69 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.74 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.76 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.77 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.78 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.80 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.81 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.82 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.83 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.84 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.87 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.88 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.90 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.91 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.94 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.95 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.97 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.98 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 5.181.3.99 - Atlanta, Georgia (Global Connectivity Solutions LLP)
+  • 89.185.80.29 - Phoenix, Arizona (Global Connectivity Solutions LLP)
+
+Germany (44 IPs):
+  • 178.16.54.144 - Düsseldorf, North Rhine-Westphalia (dus.net GmbH)
+  • 178.16.55.141 - Düsseldorf, North Rhine-Westphalia (dus.net GmbH)
+  • 178.16.55.142 - Düsseldorf, North Rhine-Westphalia (dus.net GmbH)
+  • 185.230.13.10 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.13.11 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.13.12 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.13.13 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.13.14 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.13.15 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.13.2 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.13.3 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.13.4 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.13.5 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.13.6 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.13.8 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.13.9 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.15.10 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.15.11 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.15.12 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.15.13 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.15.14 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.15.2 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.15.3 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.15.4 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.15.5 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.15.6 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.15.7 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 185.230.15.8 - Augsburg, Bavaria (K&K Kommunikationssysteme GmbH)
+  • 213.209.150.187 - Augsburg, Bavaria (Railnet LLC)
+  • 213.209.156.12 - Augsburg, Bavaria (Railnet LLC)
+  • 213.209.156.7 - Augsburg, Bavaria (Railnet LLC)
+  • 213.209.157.11 - Augsburg, Bavaria (EKSEN-BILISIM)
+  • 213.209.157.12 - Augsburg, Bavaria (EKSEN-BILISIM)
+  • 213.209.157.13 - Augsburg, Bavaria (EKSEN-BILISIM)
+  • 213.209.157.14 - Augsburg, Bavaria (EKSEN-BILISIM)
+  • 213.209.157.15 - Augsburg, Bavaria (EKSEN-BILISIM)
+  • 213.209.157.16 - Augsburg, Bavaria (EKSEN-BILISIM)
+  • 213.209.157.2 - Augsburg, Bavaria (EKSEN-BILISIM)
+  • 213.209.157.3 - Augsburg, Bavaria (EKSEN-BILISIM)
+  • 213.209.157.4 - Augsburg, Bavaria (EKSEN-BILISIM)
+  • 213.209.157.5 - Augsburg, Bavaria (EKSEN-BILISIM)
+  • 213.209.157.6 - Augsburg, Bavaria (EKSEN-BILISIM)
+  • 213.209.157.8 - Augsburg, Bavaria (EKSEN-BILISIM)
+  • 213.209.157.9 - Augsburg, Bavaria (EKSEN-BILISIM)
+
+Türkiye (11 IPs):
+  • 77.90.135.10 - Istanbul, Istanbul (YottaSrc)
+  • 77.90.135.11 - Istanbul, Istanbul (YottaSrc)
+  • 77.90.135.12 - Istanbul, Istanbul (YottaSrc)
+  • 77.90.135.13 - Istanbul, Istanbul (YottaSrc)
+  • 77.90.135.14 - Istanbul, Istanbul (YottaSrc)
+  • 77.90.135.15 - Istanbul, Istanbul (YottaSrc)
+  • 77.90.135.2 - Istanbul, Istanbul (YottaSrc)
+  • 77.90.135.4 - Istanbul, Istanbul (YottaSrc)
+  • 77.90.135.5 - Istanbul, Istanbul (YottaSrc)
+  • 77.90.135.7 - Istanbul, Istanbul (YottaSrc)
+  • 77.90.135.8 - Istanbul, Istanbul (YottaSrc)
+
+Russia (2 IPs):
+  • 178.22.24.29 - Moscow, Moscow (Galeon LLC)
+  • 178.22.24.30 - Moscow, Moscow (Galeon LLC)
+
+Iran (2 IPs):
+  • 62.133.46.22 - Tehran, Tehran (M247 Europe SRL)
+  • 62.133.46.30 - Tehran, Tehran (M247 Europe SRL)
+
+Canada (1 IPs):
+  • 194.165.17.20 - St. John's, Newfoundland and Labrador (Flyservers S.A.)
+
+Hong Kong (1 IPs):
+  • 199.45.155.87 - Hong Kong, Kowloon (Censys, Inc.)
