@@ -1,0 +1,57 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2025-12-26 09:07:56
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 36
+Análisis exitosos: 36
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 3
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+United States (34 IPs):
+  • 44.220.185.41 - Ashburn, Virginia (Amazon.com)
+  • 20.65.193.183 - San Antonio, Texas (Microsoft Corporation)
+  • 44.220.188.237 - Ashburn, Virginia (Amazon.com)
+  • 66.175.208.166 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 135.237.126.210 - Boydton, Virginia (MICROSOFT)
+  • 18.97.19.202 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 148.153.56.174 - Los Angeles, California (CDS Global Cloud Co., Ltd)
+  • 18.97.26.42 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 20.106.32.192 - Des Moines, Iowa (Microsoft Corporation)
+  • 98.80.4.120 - Ashburn, Virginia (BellSouth.net Inc.)
+  • 57.151.106.164 - Boydton, Virginia (Microsoft Corporation)
+  • 172.232.188.177 - Tukwila, Washington (Akamai Technologies, Inc.)
+  • 44.220.185.243 - Ashburn, Virginia (Amazon.com)
+  • 44.220.185.69 - Ashburn, Virginia (Amazon.com)
+  • 20.168.122.3 - Phoenix, Arizona (Microsoft Corporation)
+  • 40.76.117.18 - Boydton, Virginia (Microsoft Corporation)
+  • 104.237.151.205 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 20.64.104.237 - San Antonio, Texas (Microsoft Corporation)
+  • 135.119.89.68 - Des Moines, Iowa (Microsoft Corporation)
+  • 20.150.194.114 - Phoenix, Arizona (Microsoft Corporation)
+  • 157.245.176.143 - Santa Clara, California (DigitalOcean, LLC)
+  • 18.97.5.71 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 20.65.192.33 - San Antonio, Texas (Microsoft Corporation)
+  • 18.97.5.66 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 44.220.185.72 - Ashburn, Virginia (Amazon.com)
+  • 20.169.81.90 - Phoenix, Arizona (Microsoft Corporation)
+  • 172.234.207.202 - Chicago, Illinois (Akamai Technologies, Inc.)
+  • 69.164.213.157 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 172.234.246.109 - Tukwila, Washington (Akamai Technologies, Inc.)
+  • 18.97.19.172 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 44.220.188.127 - Ashburn, Virginia (Amazon.com)
+  • 98.80.4.35 - Ashburn, Virginia (BellSouth.net Inc.)
+  • 20.40.218.197 - Des Moines, Iowa (Microsoft Corporation)
+  • 20.127.202.110 - Boydton, Virginia (Microsoft Corporation)
+
+Canada (1 IPs):
+  • 159.203.30.22 - Toronto, Ontario (DigitalOcean, LLC)
+
+France (1 IPs):
+  • 212.83.176.126 - Paris, Île-de-France (Online)

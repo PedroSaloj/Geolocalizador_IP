@@ -1,0 +1,34 @@
+ip,status,country,country_code,city,region_name,region,isp,as,error
+10.6.28.74,error,Error API,,,,,,,private range
+10.50.150.10,error,Error API,,,,,,,private range
+10.7.24.100,error,Error API,,,,,,,private range
+92.63.197.33,success,The Netherlands,NL,Amsterdam,North Holland,NH,FOP Dmytro Nedilskyi,AS211736 FOP Dmytro Nedilskyi,
+88.210.63.61,success,The Netherlands,NL,Amsterdam,North Holland,NH,FOP Dmytro Nedilskyi,AS211736 FOP Dmytro Nedilskyi,
+92.63.197.79,success,The Netherlands,NL,Amsterdam,North Holland,NH,FOP Dmytro Nedilskyi,AS211736 FOP Dmytro Nedilskyi,
+92.63.197.80,success,The Netherlands,NL,Amsterdam,North Holland,NH,FOP Dmytro Nedilskyi,AS211736 FOP Dmytro Nedilskyi,
+92.63.197.78,success,The Netherlands,NL,Amsterdam,North Holland,NH,FOP Dmytro Nedilskyi,AS211736 FOP Dmytro Nedilskyi,
+88.210.63.62,success,The Netherlands,NL,Amsterdam,North Holland,NH,FOP Dmytro Nedilskyi,AS211736 FOP Dmytro Nedilskyi,
+88.210.63.3,success,The Netherlands,NL,Amsterdam,North Holland,NH,FOP Dmytro Nedilskyi,AS211736 FOP Dmytro Nedilskyi,
+88.210.63.4,success,The Netherlands,NL,Amsterdam,North Holland,NH,FOP Dmytro Nedilskyi,AS211736 FOP Dmytro Nedilskyi,
+74.50.76.36,success,United States,US,Englewood Cliffs,New Jersey,NJ,"Interserver, Inc","AS19318 Interserver, Inc",
+10.2.24.131,error,Error API,,,,,,,private range
+92.205.20.173,success,France,FR,Strasbourg,Grand Est,GES,Host Europe GmbH,AS21499 Host Europe GmbH,
+178.16.55.192,success,United States,US,New York,New York,NY,Railnet LLC,AS214943 Railnet LLC,
+178.16.55.177,success,United States,US,New York,New York,NY,Railnet LLC,AS214943 Railnet LLC,
+178.16.55.174,success,United States,US,New York,New York,NY,Railnet LLC,AS214943 Railnet LLC,
+178.16.55.196,success,United States,US,New York,New York,NY,Railnet LLC,AS214943 Railnet LLC,
+178.16.55.195,success,United States,US,New York,New York,NY,Railnet LLC,AS214943 Railnet LLC,
+178.16.55.210,success,United States,US,New York,New York,NY,Railnet LLC,AS214943 Railnet LLC,
+178.16.55.170,success,United States,US,New York,New York,NY,Railnet LLC,AS214943 Railnet LLC,
+178.16.55.167,success,United States,US,New York,New York,NY,Railnet LLC,AS214943 Railnet LLC,
+178.16.55.191,success,United States,US,New York,New York,NY,Railnet LLC,AS214943 Railnet LLC,
+178.16.55.166,success,United States,US,New York,New York,NY,Railnet LLC,AS214943 Railnet LLC,
+185.243.96.8,success,Ukraine,UA,Kyiv,Kyiv City,30,Rices Privately owned enterprise,AS48693 Rices Privately owned enterprise,
+92.63.197.34,success,The Netherlands,NL,Amsterdam,North Holland,NH,FOP Dmytro Nedilskyi,AS211736 FOP Dmytro Nedilskyi,
+10.7.62.138,error,Error API,,,,,,,private range
+45.138.16.239,success,Poland,PL,Warsaw,Mazovia,14,1337 Services GmbH,AS210558 1337 Services GmbH,
+5.255.101.10,success,The Netherlands,NL,Dronten,Flevoland,FL,The Infrastructure Group B.V.,AS60404 The Infrastructure Group B.V.,
+23.191.200.21,success,United States,US,Bear,Delaware,DE,Unredacted Inc,AS401401 Unredacted Inc,
+185.220.101.23,success,Germany,DE,Brandenburg,Brandenburg,BB,Stiftung Erneuerbare Freiheit,AS60729 Stiftung Erneuerbare Freiheit,
+185.220.101.31,success,Germany,DE,Brandenburg,Brandenburg,BB,Stiftung Erneuerbare Freiheit,AS60729 Stiftung Erneuerbare Freiheit,
+109.70.100.6,success,Austria,AT,Vienna,Vienna,9,Foundation for Applied Privacy,AS208323 Foundation for Applied Privacy,

@@ -1,0 +1,45 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2025-12-11 11:13:33
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 14
+Análisis exitosos: 14
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 8
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+China (4 IPs):
+  • 39.99.148.147 - Beijing, Beijing (Hangzhou Alibaba Advertising Co)
+  • 8.135.237.87 - Shenzhen, Guangdong (Hangzhou Alibaba Advertising Co., Ltd.)
+  • 117.50.192.225 - Beijing, Beijing (UCLOUD)
+  • 113.141.70.64 - Xincheng, Shaanxi (CHINANET SHAANXI province Cloud Base network)
+
+United States (3 IPs):
+  • 35.174.173.167 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 98.93.83.253 - Ashburn, Virginia (AT&T Corp.)
+  • 64.23.249.58 - Santa Clara, California (DigitalOcean, LLC)
+
+Brazil (2 IPs):
+  • 177.126.132.44 - Artur Nogueira, São Paulo (Net Aki Internet Ltda)
+  • 191.13.136.179 - Americana, São Paulo (Vivo)
+
+Canada (1 IPs):
+  • 192.171.62.226 - Unionville, Ontario (TekSavvy Solutions, Inc.)
+
+Germany (1 IPs):
+  • 45.132.1.213 - Frankfurt Am Main, Hesse (Miglovets Egor Andreevich)
+
+The Netherlands (1 IPs):
+  • 167.99.222.32 - Amsterdam, North Holland (DigitalOcean, LLC)
+
+Indonesia (1 IPs):
+  • 103.67.244.227 - Jakarta, Jakarta (PT Deneva)
+
+Hong Kong (1 IPs):
+  • 152.32.240.168 - Hong Kong, Kowloon (UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED)

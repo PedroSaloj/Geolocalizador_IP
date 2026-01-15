@@ -1,0 +1,766 @@
+================================================================================
+REPORTE DETALLADO DE GEOLOCALIZACIÓN DE IPs
+================================================================================
+Fecha y hora: 2026-01-14 11:36:20
+Total de registros: 76
+
+REGISTRO #001
+---------------
+IP: 139.144.135.236
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #002
+---------------
+IP: 74.207.253.160
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #003
+---------------
+IP: 45.56.94.61
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #004
+---------------
+IP: 173.230.155.151
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #005
+---------------
+IP: 139.177.206.6
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #006
+---------------
+IP: 45.33.75.28
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #007
+---------------
+IP: 45.79.214.23
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #008
+---------------
+IP: 45.79.214.253
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #009
+---------------
+IP: 173.230.155.26
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #010
+---------------
+IP: 97.107.134.31
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #011
+---------------
+IP: 45.33.96.214
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #012
+---------------
+IP: 45.79.214.237
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #013
+---------------
+IP: 194.195.208.213
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #014
+---------------
+IP: 97.107.139.94
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #015
+---------------
+IP: 45.33.7.4
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #016
+---------------
+IP: 104.237.132.63
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #017
+---------------
+IP: 45.79.7.213
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #018
+---------------
+IP: 50.116.23.67
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #019
+---------------
+IP: 50.116.44.20
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #020
+---------------
+IP: 194.195.208.25
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #021
+---------------
+IP: 45.33.16.187
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #022
+---------------
+IP: 96.126.98.168
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #023
+---------------
+IP: 104.237.150.123
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #024
+---------------
+IP: 45.79.175.85
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #025
+---------------
+IP: 45.33.96.41
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #026
+---------------
+IP: 173.255.247.156
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #027
+---------------
+IP: 192.155.84.74
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #028
+---------------
+IP: 96.126.98.20
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #029
+---------------
+IP: 45.56.100.206
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #030
+---------------
+IP: 45.56.72.13
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #031
+---------------
+IP: 173.255.248.25
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #032
+---------------
+IP: 50.116.2.219
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #033
+---------------
+IP: 194.195.208.70
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #034
+---------------
+IP: 50.116.30.65
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #035
+---------------
+IP: 172.104.5.74
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #036
+---------------
+IP: 50.116.23.44
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #037
+---------------
+IP: 45.79.214.122
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #038
+---------------
+IP: 18.117.109.14
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #039
+---------------
+IP: 18.119.13.69
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #040
+---------------
+IP: 194.180.49.218
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #041
+---------------
+IP: 50.116.23.178
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #042
+---------------
+IP: 45.33.88.175
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #043
+---------------
+IP: 104.237.132.65
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #044
+---------------
+IP: 13.59.16.128
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #045
+---------------
+IP: 104.156.155.8
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Honolulu
+Región: Hawaii (HI)
+ISP: Academy Internet Research Limited Liability Company
+AS: AS400161 Academy for Internet Research Limited Liability Company
+
+REGISTRO #046
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #047
+---------------
+IP: 3.14.82.245
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #048
+---------------
+IP: 82.147.84.77
+Estado: ÉXITO
+País: United Kingdom (GB)
+Ciudad: London
+Región: England (ENG)
+ISP: BAXET
+AS: AS211860 Nerushenko Vyacheslav Nikolaevich
+
+REGISTRO #049
+---------------
+IP: 82.147.85.37
+Estado: ÉXITO
+País: Russia (RU)
+Ciudad: Noril'sk
+Región: Krasnoyarsk Krai (KYA)
+ISP: Nerushenko Vyacheslav Nikolaevich
+AS: AS211860 Nerushenko Vyacheslav Nikolaevich
+
+REGISTRO #050
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #051
+---------------
+IP: 3.144.239.16
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #052
+---------------
+IP: 194.180.49.217
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #053
+---------------
+IP: 13.59.132.170
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #054
+---------------
+IP: 77.90.185.43
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Augsburg
+Región: Bavaria (BY)
+ISP: Inside Network LTD
+AS: AS215476 Inside Network LTD
+
+REGISTRO #055
+---------------
+IP: 77.90.185.235
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Augsburg
+Región: Bavaria (BY)
+ISP: Inside Network LTD
+AS: AS215476 Inside Network LTD
+
+REGISTRO #056
+---------------
+IP: 176.65.148.92
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Eygelshoven
+Región: Limburg (LI)
+ISP: Pfcloud UG (haftungsbeschrankt)
+AS: AS51396 Pfcloud UG
+
+REGISTRO #057
+---------------
+IP: 194.180.49.218
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #058
+---------------
+IP: 194.180.49.217
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #059
+---------------
+IP: 198.58.117.211
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #060
+---------------
+IP: 18.189.28.87
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #061
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #062
+---------------
+IP: 18.118.107.228
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #063
+---------------
+IP: 104.156.155.8
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Honolulu
+Región: Hawaii (HI)
+ISP: Academy Internet Research Limited Liability Company
+AS: AS400161 Academy for Internet Research Limited Liability Company
+
+REGISTRO #064
+---------------
+IP: 82.147.84.74
+Estado: ÉXITO
+País: United Kingdom (GB)
+Ciudad: London
+Región: England (ENG)
+ISP: BAXET
+AS: AS211860 Nerushenko Vyacheslav Nikolaevich
+
+REGISTRO #065
+---------------
+IP: 82.147.84.38
+Estado: ÉXITO
+País: United Kingdom (GB)
+Ciudad: London
+Región: England (ENG)
+ISP: BAXET
+AS: AS211860 Nerushenko Vyacheslav Nikolaevich
+
+REGISTRO #066
+---------------
+IP: 82.147.85.33
+Estado: ÉXITO
+País: Russia (RU)
+Ciudad: Noril'sk
+Región: Krasnoyarsk Krai (KYA)
+ISP: Nerushenko Vyacheslav Nikolaevich
+AS: AS211860 Nerushenko Vyacheslav Nikolaevich
+
+REGISTRO #067
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #068
+---------------
+IP: 18.221.180.165
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #069
+---------------
+IP: 82.147.85.37
+Estado: ÉXITO
+País: Russia (RU)
+Ciudad: Noril'sk
+Región: Krasnoyarsk Krai (KYA)
+ISP: Nerushenko Vyacheslav Nikolaevich
+AS: AS211860 Nerushenko Vyacheslav Nikolaevich
+
+REGISTRO #070
+---------------
+IP: 3.18.108.78
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #071
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #072
+---------------
+IP: 194.180.49.217
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #073
+---------------
+IP: 77.90.185.52
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Augsburg
+Región: Bavaria (BY)
+ISP: Inside Network LTD
+AS: AS215476 Inside Network LTD
+
+REGISTRO #074
+---------------
+IP: 18.219.47.173
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #075
+---------------
+IP: 172.233.190.104
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Miami
+Región: Florida (FL)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #076
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+

@@ -1,0 +1,64 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2026-01-09 17:28:02
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 33
+Análisis exitosos: 28
+Análisis fallidos: 5
+Tasa de éxito: 84.8%
+Países únicos encontrados: 7
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+United States (12 IPs):
+  • 74.50.76.36 - Englewood Cliffs, New Jersey (Interserver, Inc)
+  • 178.16.55.192 - New York, New York (Railnet LLC)
+  • 178.16.55.177 - New York, New York (Railnet LLC)
+  • 178.16.55.174 - New York, New York (Railnet LLC)
+  • 178.16.55.196 - New York, New York (Railnet LLC)
+  • 178.16.55.195 - New York, New York (Railnet LLC)
+  • 178.16.55.210 - New York, New York (Railnet LLC)
+  • 178.16.55.170 - New York, New York (Railnet LLC)
+  • 178.16.55.167 - New York, New York (Railnet LLC)
+  • 178.16.55.191 - New York, New York (Railnet LLC)
+  • 178.16.55.166 - New York, New York (Railnet LLC)
+  • 23.191.200.21 - Bear, Delaware (Unredacted Inc)
+
+The Netherlands (10 IPs):
+  • 92.63.197.33 - Amsterdam, North Holland (FOP Dmytro Nedilskyi)
+  • 88.210.63.61 - Amsterdam, North Holland (FOP Dmytro Nedilskyi)
+  • 92.63.197.79 - Amsterdam, North Holland (FOP Dmytro Nedilskyi)
+  • 92.63.197.80 - Amsterdam, North Holland (FOP Dmytro Nedilskyi)
+  • 92.63.197.78 - Amsterdam, North Holland (FOP Dmytro Nedilskyi)
+  • 88.210.63.62 - Amsterdam, North Holland (FOP Dmytro Nedilskyi)
+  • 88.210.63.3 - Amsterdam, North Holland (FOP Dmytro Nedilskyi)
+  • 88.210.63.4 - Amsterdam, North Holland (FOP Dmytro Nedilskyi)
+  • 92.63.197.34 - Amsterdam, North Holland (FOP Dmytro Nedilskyi)
+  • 5.255.101.10 - Dronten, Flevoland (The Infrastructure Group B.V.)
+
+Error API (5 IPs):
+  • 10.6.28.74 - ERROR: private range
+  • 10.50.150.10 - ERROR: private range
+  • 10.7.24.100 - ERROR: private range
+  • 10.2.24.131 - ERROR: private range
+  • 10.7.62.138 - ERROR: private range
+
+Germany (2 IPs):
+  • 185.220.101.23 - Brandenburg, Brandenburg (Stiftung Erneuerbare Freiheit)
+  • 185.220.101.31 - Brandenburg, Brandenburg (Stiftung Erneuerbare Freiheit)
+
+France (1 IPs):
+  • 92.205.20.173 - Strasbourg, Grand Est (Host Europe GmbH)
+
+Ukraine (1 IPs):
+  • 185.243.96.8 - Kyiv, Kyiv City (Rices Privately owned enterprise)
+
+Poland (1 IPs):
+  • 45.138.16.239 - Warsaw, Mazovia (1337 Services GmbH)
+
+Austria (1 IPs):
+  • 109.70.100.6 - Vienna, Vienna (Foundation for Applied Privacy)

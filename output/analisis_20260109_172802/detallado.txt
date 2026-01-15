@@ -1,0 +1,316 @@
+================================================================================
+REPORTE DETALLADO DE GEOLOCALIZACIÓN DE IPs
+================================================================================
+Fecha y hora: 2026-01-09 17:28:02
+Total de registros: 33
+
+REGISTRO #001
+---------------
+IP: 10.6.28.74
+Estado: ERROR
+Error: private range
+
+REGISTRO #002
+---------------
+IP: 10.50.150.10
+Estado: ERROR
+Error: private range
+
+REGISTRO #003
+---------------
+IP: 10.7.24.100
+Estado: ERROR
+Error: private range
+
+REGISTRO #004
+---------------
+IP: 92.63.197.33
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: FOP Dmytro Nedilskyi
+AS: AS211736 FOP Dmytro Nedilskyi
+
+REGISTRO #005
+---------------
+IP: 88.210.63.61
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: FOP Dmytro Nedilskyi
+AS: AS211736 FOP Dmytro Nedilskyi
+
+REGISTRO #006
+---------------
+IP: 92.63.197.79
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: FOP Dmytro Nedilskyi
+AS: AS211736 FOP Dmytro Nedilskyi
+
+REGISTRO #007
+---------------
+IP: 92.63.197.80
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: FOP Dmytro Nedilskyi
+AS: AS211736 FOP Dmytro Nedilskyi
+
+REGISTRO #008
+---------------
+IP: 92.63.197.78
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: FOP Dmytro Nedilskyi
+AS: AS211736 FOP Dmytro Nedilskyi
+
+REGISTRO #009
+---------------
+IP: 88.210.63.62
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: FOP Dmytro Nedilskyi
+AS: AS211736 FOP Dmytro Nedilskyi
+
+REGISTRO #010
+---------------
+IP: 88.210.63.3
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: FOP Dmytro Nedilskyi
+AS: AS211736 FOP Dmytro Nedilskyi
+
+REGISTRO #011
+---------------
+IP: 88.210.63.4
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: FOP Dmytro Nedilskyi
+AS: AS211736 FOP Dmytro Nedilskyi
+
+REGISTRO #012
+---------------
+IP: 74.50.76.36
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Englewood Cliffs
+Región: New Jersey (NJ)
+ISP: Interserver, Inc
+AS: AS19318 Interserver, Inc
+
+REGISTRO #013
+---------------
+IP: 10.2.24.131
+Estado: ERROR
+Error: private range
+
+REGISTRO #014
+---------------
+IP: 92.205.20.173
+Estado: ÉXITO
+País: France (FR)
+Ciudad: Strasbourg
+Región: Grand Est (GES)
+ISP: Host Europe GmbH
+AS: AS21499 Host Europe GmbH
+
+REGISTRO #015
+---------------
+IP: 178.16.55.192
+Estado: ÉXITO
+País: United States (US)
+Ciudad: New York
+Región: New York (NY)
+ISP: Railnet LLC
+AS: AS214943 Railnet LLC
+
+REGISTRO #016
+---------------
+IP: 178.16.55.177
+Estado: ÉXITO
+País: United States (US)
+Ciudad: New York
+Región: New York (NY)
+ISP: Railnet LLC
+AS: AS214943 Railnet LLC
+
+REGISTRO #017
+---------------
+IP: 178.16.55.174
+Estado: ÉXITO
+País: United States (US)
+Ciudad: New York
+Región: New York (NY)
+ISP: Railnet LLC
+AS: AS214943 Railnet LLC
+
+REGISTRO #018
+---------------
+IP: 178.16.55.196
+Estado: ÉXITO
+País: United States (US)
+Ciudad: New York
+Región: New York (NY)
+ISP: Railnet LLC
+AS: AS214943 Railnet LLC
+
+REGISTRO #019
+---------------
+IP: 178.16.55.195
+Estado: ÉXITO
+País: United States (US)
+Ciudad: New York
+Región: New York (NY)
+ISP: Railnet LLC
+AS: AS214943 Railnet LLC
+
+REGISTRO #020
+---------------
+IP: 178.16.55.210
+Estado: ÉXITO
+País: United States (US)
+Ciudad: New York
+Región: New York (NY)
+ISP: Railnet LLC
+AS: AS214943 Railnet LLC
+
+REGISTRO #021
+---------------
+IP: 178.16.55.170
+Estado: ÉXITO
+País: United States (US)
+Ciudad: New York
+Región: New York (NY)
+ISP: Railnet LLC
+AS: AS214943 Railnet LLC
+
+REGISTRO #022
+---------------
+IP: 178.16.55.167
+Estado: ÉXITO
+País: United States (US)
+Ciudad: New York
+Región: New York (NY)
+ISP: Railnet LLC
+AS: AS214943 Railnet LLC
+
+REGISTRO #023
+---------------
+IP: 178.16.55.191
+Estado: ÉXITO
+País: United States (US)
+Ciudad: New York
+Región: New York (NY)
+ISP: Railnet LLC
+AS: AS214943 Railnet LLC
+
+REGISTRO #024
+---------------
+IP: 178.16.55.166
+Estado: ÉXITO
+País: United States (US)
+Ciudad: New York
+Región: New York (NY)
+ISP: Railnet LLC
+AS: AS214943 Railnet LLC
+
+REGISTRO #025
+---------------
+IP: 185.243.96.8
+Estado: ÉXITO
+País: Ukraine (UA)
+Ciudad: Kyiv
+Región: Kyiv City (30)
+ISP: Rices Privately owned enterprise
+AS: AS48693 Rices Privately owned enterprise
+
+REGISTRO #026
+---------------
+IP: 92.63.197.34
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: FOP Dmytro Nedilskyi
+AS: AS211736 FOP Dmytro Nedilskyi
+
+REGISTRO #027
+---------------
+IP: 10.7.62.138
+Estado: ERROR
+Error: private range
+
+REGISTRO #028
+---------------
+IP: 45.138.16.239
+Estado: ÉXITO
+País: Poland (PL)
+Ciudad: Warsaw
+Región: Mazovia (14)
+ISP: 1337 Services GmbH
+AS: AS210558 1337 Services GmbH
+
+REGISTRO #029
+---------------
+IP: 5.255.101.10
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Dronten
+Región: Flevoland (FL)
+ISP: The Infrastructure Group B.V.
+AS: AS60404 The Infrastructure Group B.V.
+
+REGISTRO #030
+---------------
+IP: 23.191.200.21
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Bear
+Región: Delaware (DE)
+ISP: Unredacted Inc
+AS: AS401401 Unredacted Inc
+
+REGISTRO #031
+---------------
+IP: 185.220.101.23
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Brandenburg
+Región: Brandenburg (BB)
+ISP: Stiftung Erneuerbare Freiheit
+AS: AS60729 Stiftung Erneuerbare Freiheit
+
+REGISTRO #032
+---------------
+IP: 185.220.101.31
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Brandenburg
+Región: Brandenburg (BB)
+ISP: Stiftung Erneuerbare Freiheit
+AS: AS60729 Stiftung Erneuerbare Freiheit
+
+REGISTRO #033
+---------------
+IP: 109.70.100.6
+Estado: ÉXITO
+País: Austria (AT)
+Ciudad: Vienna
+Región: Vienna (9)
+ISP: Foundation for Applied Privacy
+AS: AS208323 Foundation for Applied Privacy
+

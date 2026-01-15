@@ -1,0 +1,635 @@
+================================================================================
+REPORTE DETALLADO DE GEOLOCALIZACIÓN DE IPs
+================================================================================
+Fecha y hora: 2026-01-02 09:27:59
+Total de registros: 63
+
+REGISTRO #001
+---------------
+IP: 62.210.132.19
+Estado: ÉXITO
+País: France (FR)
+Ciudad: Paris
+Región: Île-de-France (IDF)
+ISP: Online S.A.S.
+AS: AS12876 SCALEWAY S.A.S.
+
+REGISTRO #002
+---------------
+IP: 178.128.37.88
+Estado: ÉXITO
+País: United Kingdom (GB)
+Ciudad: Slough
+Región: England (ENG)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #003
+---------------
+IP: 198.58.117.211
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #004
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #005
+---------------
+IP: 104.156.155.4
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Honolulu
+Región: Hawaii (HI)
+ISP: Academy Internet Research Limited Liability Company
+AS: AS400161 Academy for Internet Research Limited Liability Company
+
+REGISTRO #006
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #007
+---------------
+IP: 198.58.117.211
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #008
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #009
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #010
+---------------
+IP: 144.126.206.252
+Estado: ÉXITO
+País: United Kingdom (GB)
+Ciudad: Slough
+Región: England (ENG)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #011
+---------------
+IP: 45.79.190.216
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #012
+---------------
+IP: 104.156.155.4
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Honolulu
+Región: Hawaii (HI)
+ISP: Academy Internet Research Limited Liability Company
+AS: AS400161 Academy for Internet Research Limited Liability Company
+
+REGISTRO #013
+---------------
+IP: 104.156.155.4
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Honolulu
+Región: Hawaii (HI)
+ISP: Academy Internet Research Limited Liability Company
+AS: AS400161 Academy for Internet Research Limited Liability Company
+
+REGISTRO #014
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #015
+---------------
+IP: 69.164.213.157
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #016
+---------------
+IP: 18.118.107.228
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #017
+---------------
+IP: 52.15.78.252
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #018
+---------------
+IP: 172.233.111.227
+Estado: ÉXITO
+País: Spain (ES)
+Ciudad: Madrid
+Región: Madrid (MD)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #019
+---------------
+IP: 3.142.97.232
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #020
+---------------
+IP: 176.117.107.46
+Estado: ÉXITO
+País: Iran (IR)
+Ciudad: Tehran
+Región: Tehran (23)
+ISP: Noavaran System Sarv Co.Ltd
+
+REGISTRO #021
+---------------
+IP: 172.233.178.66
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Miami
+Región: Florida (FL)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #022
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #023
+---------------
+IP: 46.17.96.38
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: Hostkey B.V.
+AS: AS57043 HOSTKEY B.V.
+
+REGISTRO #024
+---------------
+IP: 194.180.49.145
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #025
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #026
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #027
+---------------
+IP: 3.23.59.18
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #028
+---------------
+IP: 172.105.73.148
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Frankfurt am Main
+Región: Hesse (HE)
+ISP: Akamai Technologies
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #029
+---------------
+IP: 79.124.62.162
+Estado: ÉXITO
+País: Seychelles (SC)
+Ciudad: Victoria
+Región: La Rivière Anglaise (16)
+ISP: DM AUTO EOOD
+AS: AS207812 DM AUTO EOOD
+
+REGISTRO #030
+---------------
+IP: 172.105.73.148
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Frankfurt am Main
+Región: Hesse (HE)
+ISP: Akamai Technologies
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #031
+---------------
+IP: 79.124.62.174
+Estado: ÉXITO
+País: Seychelles (SC)
+Ciudad: Victoria
+Región: La Rivière Anglaise (16)
+ISP: DM AUTO EOOD
+AS: AS207812 DM AUTO EOOD
+
+REGISTRO #032
+---------------
+IP: 79.124.62.166
+Estado: ÉXITO
+País: Seychelles (SC)
+Ciudad: Victoria
+Región: La Rivière Anglaise (16)
+ISP: DM AUTO EOOD
+AS: AS207812 DM AUTO EOOD
+
+REGISTRO #033
+---------------
+IP: 3.144.239.16
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #034
+---------------
+IP: 194.180.49.145
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #035
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #036
+---------------
+IP: 3.15.179.241
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #037
+---------------
+IP: 217.21.193.74
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Groningen
+Región: Groningen (GR)
+ISP: Osso B.V.
+AS: AS43366 OSSO B.V.
+
+REGISTRO #038
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #039
+---------------
+IP: 62.210.136.166
+Estado: ÉXITO
+País: France (FR)
+Ciudad: Paris
+Región: Île-de-France (IDF)
+ISP: Online S.A.S.
+AS: AS12876 SCALEWAY S.A.S.
+
+REGISTRO #040
+---------------
+IP: 172.233.178.66
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Miami
+Región: Florida (FL)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #041
+---------------
+IP: 188.166.171.180
+Estado: ÉXITO
+País: United Kingdom (GB)
+Ciudad: Slough
+Región: England (ENG)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #042
+---------------
+IP: 172.232.9.106
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Chicago
+Región: Illinois (IL)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #043
+---------------
+IP: 79.124.62.162
+Estado: ÉXITO
+País: Seychelles (SC)
+Ciudad: Victoria
+Región: La Rivière Anglaise (16)
+ISP: DM AUTO EOOD
+AS: AS207812 DM AUTO EOOD
+
+REGISTRO #044
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #045
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #046
+---------------
+IP: 172.105.58.98
+Estado: ÉXITO
+País: India (IN)
+Ciudad: Mumbai
+Región: Maharashtra (MH)
+ISP: Akamai Technologies
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #047
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #048
+---------------
+IP: 104.152.52.100
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Chicago
+Región: Illinois (IL)
+ISP: Rethem Hosting LLC
+AS: AS51088 A2B IP B.V.
+
+REGISTRO #049
+---------------
+IP: 46.17.96.38
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: Hostkey B.V.
+AS: AS57043 HOSTKEY B.V.
+
+REGISTRO #050
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #051
+---------------
+IP: 3.144.120.14
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #052
+---------------
+IP: 172.233.111.227
+Estado: ÉXITO
+País: Spain (ES)
+Ciudad: Madrid
+Región: Madrid (MD)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #053
+---------------
+IP: 194.180.49.145
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #054
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #055
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #056
+---------------
+IP: 18.117.109.14
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #057
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #058
+---------------
+IP: 172.232.9.106
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Chicago
+Región: Illinois (IL)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #059
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #060
+---------------
+IP: 139.162.225.221
+Estado: ÉXITO
+País: United Kingdom (GB)
+Ciudad: London
+Región: England (ENG)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #061
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #062
+---------------
+IP: 46.17.96.38
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: Hostkey B.V.
+AS: AS57043 HOSTKEY B.V.
+
+REGISTRO #063
+---------------
+IP: 194.180.49.70
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+

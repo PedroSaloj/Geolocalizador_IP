@@ -1,0 +1,266 @@
+================================================================================
+REPORTE DETALLADO DE GEOLOCALIZACIÓN DE IPs
+================================================================================
+Fecha y hora: 2026-01-07 11:47:07
+Total de registros: 26
+
+REGISTRO #001
+---------------
+IP: 39.99.148.147
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Beijing
+Región: Beijing (BJ)
+ISP: Hangzhou Alibaba Advertising Co
+AS: AS37963 Hangzhou Alibaba Advertising Co.,Ltd.
+
+REGISTRO #002
+---------------
+IP: 177.126.132.44
+Estado: ÉXITO
+País: Brazil (BR)
+Ciudad: Artur Nogueira
+Región: São Paulo (SP)
+ISP: Net Aki Internet Ltda
+AS: AS262343 Net Aki Internet Ltda
+
+REGISTRO #003
+---------------
+IP: 194.180.48.63
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #004
+---------------
+IP: 157.245.67.110
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #005
+---------------
+IP: 115.190.249.199
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Beijing
+Región: Beijing (BJ)
+ISP: GWBN-WUHAN's IP
+AS: AS137718 Beijing Volcano Engine Technology Co., Ltd.
+
+REGISTRO #006
+---------------
+IP: 165.154.182.179
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Los Angeles
+Región: California (CA)
+ISP: UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS: AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+
+REGISTRO #007
+---------------
+IP: 47.239.59.121
+Estado: ÉXITO
+País: Hong Kong (HK)
+Ciudad: Hong Kong
+Región: Kowloon ()
+ISP: Alibaba Cloud LLC
+AS: AS45102 Alibaba (US) Technology Co., Ltd.
+
+REGISTRO #008
+---------------
+IP: 207.154.232.101
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Frankfurt am Main
+Región: Hesse (HE)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #009
+---------------
+IP: 167.99.222.32
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #010
+---------------
+IP: 3.91.65.194
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon Technologies Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #011
+---------------
+IP: 39.99.148.147
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Beijing
+Región: Beijing (BJ)
+ISP: Hangzhou Alibaba Advertising Co
+AS: AS37963 Hangzhou Alibaba Advertising Co.,Ltd.
+
+REGISTRO #012
+---------------
+IP: 20.164.21.26
+Estado: ÉXITO
+País: South Africa (ZA)
+Ciudad: Johannesburg
+Región: Gauteng (GP)
+ISP: Microsoft Corporation
+AS: AS8075 Microsoft Corporation
+
+REGISTRO #013
+---------------
+IP: 39.99.148.147
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Beijing
+Región: Beijing (BJ)
+ISP: Hangzhou Alibaba Advertising Co
+AS: AS37963 Hangzhou Alibaba Advertising Co.,Ltd.
+
+REGISTRO #014
+---------------
+IP: 203.171.29.193
+Estado: ÉXITO
+País: Vietnam (VN)
+Ciudad: Hanoi
+Región: Hanoi (HN)
+ISP: CMC Telecom Infrastructure Company
+AS: AS45903 CMC Telecom Infrastructure Company
+
+REGISTRO #015
+---------------
+IP: 18.117.250.83
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Dublin
+Región: Ohio (OH)
+ISP: Amazon.com, Inc.
+AS: AS16509 Amazon.com, Inc.
+
+REGISTRO #016
+---------------
+IP: 54.221.130.220
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon Technologies Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #017
+---------------
+IP: 204.76.203.83
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Eygelshoven
+Región: Limburg (LI)
+ISP: Pfcloud UG
+AS: AS51396 Pfcloud UG
+
+REGISTRO #018
+---------------
+IP: 60.188.249.64
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Hangzhou
+Región: Zhejiang (ZJ)
+ISP: Chinanet
+AS: AS58461 CT-HangZhou-IDC
+
+REGISTRO #019
+---------------
+IP: 47.86.3.155
+Estado: ÉXITO
+País: Hong Kong (HK)
+Ciudad: Hong Kong
+Región: Kowloon ()
+ISP: Alibaba Cloud LLC
+AS: AS45102 Alibaba (US) Technology Co., Ltd.
+
+REGISTRO #020
+---------------
+IP: 47.86.3.155
+Estado: ÉXITO
+País: Hong Kong (HK)
+Ciudad: Hong Kong
+Región: Kowloon ()
+ISP: Alibaba Cloud LLC
+AS: AS45102 Alibaba (US) Technology Co., Ltd.
+
+REGISTRO #021
+---------------
+IP: 8.218.172.128
+Estado: ÉXITO
+País: Hong Kong (HK)
+Ciudad: Hong Kong
+Región: Kowloon ()
+ISP: Alibaba (US) Technology Co., Ltd.
+AS: AS45102 Alibaba (US) Technology Co., Ltd.
+
+REGISTRO #022
+---------------
+IP: 104.131.185.141
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Clifton
+Región: New Jersey (NJ)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #023
+---------------
+IP: 64.226.92.248
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Frankfurt am Main
+Región: Hesse (HE)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #024
+---------------
+IP: 101.126.143.51
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Haidian
+Región: Beijing (BJ)
+ISP: Beijing Volcano Engine Technology Co., Ltd.
+AS: AS137718 Beijing Volcano Engine Technology Co., Ltd.
+
+REGISTRO #025
+---------------
+IP: 47.101.137.46
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Shanghai
+Región: Shanghai (SH)
+ISP: Addresses CNNIC
+AS: AS37963 Hangzhou Alibaba Advertising Co.,Ltd.
+
+REGISTRO #026
+---------------
+IP: 170.64.167.72
+Estado: ÉXITO
+País: Australia (AU)
+Ciudad: Sydney
+Región: New South Wales (NSW)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+

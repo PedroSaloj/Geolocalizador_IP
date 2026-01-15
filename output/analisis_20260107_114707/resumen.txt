@@ -1,0 +1,59 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2026-01-07 11:47:07
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 26
+Análisis exitosos: 26
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 9
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+China (7 IPs):
+  • 39.99.148.147 - Beijing, Beijing (Hangzhou Alibaba Advertising Co)
+  • 115.190.249.199 - Beijing, Beijing (GWBN-WUHAN's IP)
+  • 39.99.148.147 - Beijing, Beijing (Hangzhou Alibaba Advertising Co)
+  • 39.99.148.147 - Beijing, Beijing (Hangzhou Alibaba Advertising Co)
+  • 60.188.249.64 - Hangzhou, Zhejiang (Chinanet)
+  • 101.126.143.51 - Haidian, Beijing (Beijing Volcano Engine Technology Co., Ltd.)
+  • 47.101.137.46 - Shanghai, Shanghai (Addresses CNNIC)
+
+United States (5 IPs):
+  • 165.154.182.179 - Los Angeles, California (UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED)
+  • 3.91.65.194 - Ashburn, Virginia (Amazon Technologies Inc.)
+  • 18.117.250.83 - Dublin, Ohio (Amazon.com, Inc.)
+  • 54.221.130.220 - Ashburn, Virginia (Amazon Technologies Inc.)
+  • 104.131.185.141 - Clifton, New Jersey (DigitalOcean, LLC)
+
+Hong Kong (4 IPs):
+  • 47.239.59.121 - Hong Kong, Kowloon (Alibaba Cloud LLC)
+  • 47.86.3.155 - Hong Kong, Kowloon (Alibaba Cloud LLC)
+  • 47.86.3.155 - Hong Kong, Kowloon (Alibaba Cloud LLC)
+  • 8.218.172.128 - Hong Kong, Kowloon (Alibaba (US) Technology Co., Ltd.)
+
+Germany (3 IPs):
+  • 194.180.48.63 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 207.154.232.101 - Frankfurt am Main, Hesse (DigitalOcean, LLC)
+  • 64.226.92.248 - Frankfurt am Main, Hesse (DigitalOcean, LLC)
+
+The Netherlands (3 IPs):
+  • 157.245.67.110 - Amsterdam, North Holland (DigitalOcean, LLC)
+  • 167.99.222.32 - Amsterdam, North Holland (DigitalOcean, LLC)
+  • 204.76.203.83 - Eygelshoven, Limburg (Pfcloud UG)
+
+Brazil (1 IPs):
+  • 177.126.132.44 - Artur Nogueira, São Paulo (Net Aki Internet Ltda)
+
+South Africa (1 IPs):
+  • 20.164.21.26 - Johannesburg, Gauteng (Microsoft Corporation)
+
+Vietnam (1 IPs):
+  • 203.171.29.193 - Hanoi, Hanoi (CMC Telecom Infrastructure Company)
+
+Australia (1 IPs):
+  • 170.64.167.72 - Sydney, New South Wales (DigitalOcean, LLC)

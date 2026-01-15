@@ -1,0 +1,602 @@
+================================================================================
+REPORTE DETALLADO DE GEOLOCALIZACIÓN DE IPs
+================================================================================
+Fecha y hora: 2026-01-14 11:04:22
+Total de registros: 60
+
+REGISTRO #001
+---------------
+IP: 45.79.214.122
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #002
+---------------
+IP: 97.107.139.94
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #003
+---------------
+IP: 45.79.67.28
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #004
+---------------
+IP: 194.195.208.25
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #005
+---------------
+IP: 162.216.16.86
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #006
+---------------
+IP: 104.237.132.65
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #007
+---------------
+IP: 104.237.150.123
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #008
+---------------
+IP: 45.33.16.187
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #009
+---------------
+IP: 143.42.227.223
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #010
+---------------
+IP: 45.79.7.213
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #011
+---------------
+IP: 139.177.206.6
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #012
+---------------
+IP: 45.33.96.41
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #013
+---------------
+IP: 173.255.247.156
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #014
+---------------
+IP: 45.33.113.96
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #015
+---------------
+IP: 50.116.23.178
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #016
+---------------
+IP: 74.207.253.160
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #017
+---------------
+IP: 45.33.96.174
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #018
+---------------
+IP: 45.56.82.11
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #019
+---------------
+IP: 173.255.248.25
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #020
+---------------
+IP: 173.230.155.26
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #021
+---------------
+IP: 192.155.84.147
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #022
+---------------
+IP: 194.195.208.213
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #023
+---------------
+IP: 162.216.18.241
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #024
+---------------
+IP: 50.116.2.219
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #025
+---------------
+IP: 50.116.44.176
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #026
+---------------
+IP: 172.104.5.74
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #027
+---------------
+IP: 143.42.188.111
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #028
+---------------
+IP: 45.79.214.253
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #029
+---------------
+IP: 50.116.23.67
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #030
+---------------
+IP: 96.126.106.177
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #031
+---------------
+IP: 50.116.23.44
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #032
+---------------
+IP: 97.107.134.31
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #033
+---------------
+IP: 45.33.88.175
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #034
+---------------
+IP: 72.14.186.195
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #035
+---------------
+IP: 45.33.75.28
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #036
+---------------
+IP: 194.195.208.70
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #037
+---------------
+IP: 104.237.132.63
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #038
+---------------
+IP: 50.116.30.65
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #039
+---------------
+IP: 45.79.214.23
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #040
+---------------
+IP: 45.33.96.214
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #041
+---------------
+IP: 45.56.72.13
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #042
+---------------
+IP: 45.56.100.206
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #043
+---------------
+IP: 194.195.208.6
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #044
+---------------
+IP: 96.126.98.168
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #045
+---------------
+IP: 173.230.155.151
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #046
+---------------
+IP: 74.207.240.187
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #047
+---------------
+IP: 45.56.94.61
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #048
+---------------
+IP: 139.144.135.236
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #049
+---------------
+IP: 96.126.98.20
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #050
+---------------
+IP: 104.237.132.58
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #051
+---------------
+IP: 50.116.44.20
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #052
+---------------
+IP: 45.79.214.237
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Atlanta
+Región: Georgia (GA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #053
+---------------
+IP: 45.33.12.231
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #054
+---------------
+IP: 45.79.175.85
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Cedar Knolls
+Región: New Jersey (NJ)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #055
+---------------
+IP: 192.155.84.74
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Fremont
+Región: California (CA)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #056
+---------------
+IP: 45.33.7.4
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Richardson
+Región: Texas (TX)
+ISP: Akamai Technologies, Inc.
+AS: AS63949 Akamai Connected Cloud
+
+REGISTRO #057
+---------------
+IP: 82.147.84.74
+Estado: ÉXITO
+País: United Kingdom (GB)
+Ciudad: London
+Región: England (ENG)
+ISP: BAXET
+AS: AS211860 Nerushenko Vyacheslav Nikolaevich
+
+REGISTRO #058
+---------------
+IP: 194.180.49.217
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #059
+---------------
+IP: 194.180.49.218
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Berngau
+Región: Bavaria (BY)
+ISP: MEVSPACE sp. z o.o.
+AS: AS201814 MEVSPACE sp. z o.o.
+
+REGISTRO #060
+---------------
+IP: fin
+Estado: ERROR
+Error: invalid query
+

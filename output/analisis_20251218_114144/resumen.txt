@@ -1,0 +1,360 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2025-12-18 11:41:44
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 237
+Análisis exitosos: 237
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 54
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+Vietnam (43 IPs):
+  • 14.248.119.144 - Hanoi, Hanoi (VNPT)
+  • 123.23.60.144 - Biên Hòa, Đồng Nai Province (VietNam Post and Telecom Corporation)
+  • 14.191.220.227 - Ho Chi Minh City, Ho Chi Minh (VNPT)
+  • 14.191.226.144 - Biên Hòa, Đồng Nai Province (VNPT)
+  • 14.191.17.205 - Hưng Yên, Hưng Yên Province (VNPT)
+  • 14.177.161.210 - Hanoi, Hanoi (VNPT)
+  • 14.171.31.142 - Phủ Lý, Hà Nam Province (VNPT-VNNIC)
+  • 14.160.147.150 - Can Tho, Can Tho (VNPT)
+  • 14.182.72.33 - Hanoi, Hanoi (VNPT)
+  • 222.252.126.134 - Hanoi, Hanoi (VietNam Post and Telecom Corporation)
+  • 113.183.85.188 - Hanoi, Hanoi (VNPT)
+  • 14.189.28.175 - Hanoi, Hanoi (VNPT)
+  • 113.183.0.55 - Hanoi, Hanoi (VNPT)
+  • 14.171.51.205 - Phủ Lý, Hà Nam Province (VNPT-VNNIC)
+  • 113.184.197.2 - Can Tho, Can Tho (VNPT)
+  • 14.171.1.175 - Phủ Lý, Hà Nam Province (VNPT-VNNIC)
+  • 123.16.146.38 - Hanoi, Hanoi (VNPT)
+  • 113.173.159.199 - Ho Chi Minh City, Ho Chi Minh (VietNam Post and Telecom Corporation)
+  • 14.172.191.216 - Hanoi, Hanoi (VNPT-VNNIC)
+  • 14.191.251.167 - Da Nang, Da Nang (VNPT)
+  • 14.233.66.134 - Da Nang, Da Nang (VNPT)
+  • 14.177.42.51 - Hanoi, Hanoi (VNPT)
+  • 123.23.219.247 - Ho Chi Minh City, Ho Chi Minh (VietNam Post and Telecom Corporation)
+  • 113.178.201.138 - Ho Chi Minh City, Ho Chi Minh (VNPT)
+  • 123.24.92.191 - Việt Hưng, Bắc Ninh Province (VietNam Post and Telecom Corporation)
+  • 14.172.132.86 - Hanoi, Hanoi (VNPT-VNNIC)
+  • 14.163.146.203 - Hải Dương, Hải Dương Province (VNPT-VNNIC)
+  • 113.177.93.220 - Cầu Giát, Nghệ An Province (VNPT-VNNIC)
+  • 222.253.154.90 - Ho Chi Minh City, Ho Chi Minh (VietNam Post and Telecom Corporation)
+  • 113.172.137.241 - Ho Chi Minh City, Ho Chi Minh (VietNam Post and Telecom Corporation)
+  • 113.182.114.128 - Ho Chi Minh City, Ho Chi Minh (VNPT-VNNIC)
+  • 113.180.62.111 - Tây Ninh, Tay Ninh (VNPT)
+  • 113.176.250.67 - Hoài Ân, Gia Lai (VNPT-VNNIC)
+  • 113.176.100.38 - Da Nang, Da Nang City (VNPT-VNNIC)
+  • 113.161.214.252 - Ho Chi Minh City, Ho Chi Minh (VietNam Post and Telecom Corporation)
+  • 123.19.203.210 - Da Nang, Da Nang (VietNam Post and Telecom Corporation)
+  • 113.167.61.29 - Hanoi, Hanoi (VietNam Post and Telecom Corporation)
+  • 113.173.189.105 - Ho Chi Minh City, Ho Chi Minh (VietNam Post and Telecom Corporation)
+  • 113.165.82.105 - Hanoi, Hanoi (VietNam Post and Telecom Corporation)
+  • 14.162.152.46 - Hanoi, Hanoi (VNPT-VNNIC)
+  • 14.178.144.75 - Ninh Bình, Ninh Bình Province (VNPT)
+  • 14.186.82.186 - Ho Chi Minh City, Ho Chi Minh (VNPT)
+  • 14.186.119.117 - Ho Chi Minh City, Ho Chi Minh (VNPT)
+
+Pakistan (14 IPs):
+  • 154.192.160.200 - Islamabad, Islamabad (Nayatel Private Limited)
+  • 103.115.197.174 - Lahore, Punjab (AMBITIONS COMMUNICATION SYSTEM (SMC-PRIVATE) LIMITED)
+  • 182.186.21.241 - Multan, Punjab (Pakistan Telecommuication company limited)
+  • 110.38.226.149 - Lahore, Punjab (Wateen Telecom Limited)
+  • 117.102.62.227 - Karachi, Sindh (Worldcall Multimedia Limited)
+  • 103.204.33.28 - Faisalabad, Punjab (Pace Telecom and Brodcasting Private Limited)
+  • 39.34.135.35 - Karachi, Sindh (Connect Communication)
+  • 203.81.238.60 - Gilgit, Gilgit-Baltistan (Special Communication Organization)
+  • 139.135.32.237 - Lahore, Punjab (Cyber Internet Services (Private) Limited)
+  • 154.192.161.33 - Islamabad, Islamabad (Nayatel Private Limited)
+  • 119.152.228.50 - Lahore, Punjab (Connect Communication)
+  • 59.103.108.144 - Multan, Punjab (Pakistan Telecommuication company limited)
+  • 119.73.119.182 - Jhelum, Punjab (LDNPK)
+  • 119.155.178.136 - Karachi, Sindh (PTCL Triple Play Project)
+
+Hong Kong (13 IPs):
+  • 8.217.213.41 - Hong Kong, Kowloon (Alibaba (US) Technology Co., Ltd.)
+  • 8.217.213.94 - Hong Kong, Kowloon (Alibaba (US) Technology Co., Ltd.)
+  • 8.217.212.190 - Hong Kong, Kowloon (Alibaba (US) Technology Co., Ltd.)
+  • 8.217.213.252 - Hong Kong, Kowloon (Alibaba (US) Technology Co., Ltd.)
+  • 8.217.212.250 - Hong Kong, Kowloon (Alibaba (US) Technology Co., Ltd.)
+  • 8.217.152.218 - Hong Kong, Kowloon (Alibaba (US) Technology Co., Ltd.)
+  • 8.217.133.43 - Hong Kong, Kowloon (Alibaba (US) Technology Co., Ltd.)
+  • 8.217.163.128 - Hong Kong, Kowloon (Alibaba (US) Technology Co., Ltd.)
+  • 8.217.180.93 - Hong Kong, Kowloon (Alibaba (US) Technology Co., Ltd.)
+  • 8.217.151.41 - Hong Kong, Kowloon (Alibaba (US) Technology Co., Ltd.)
+  • 8.218.220.87 - Hong Kong, Kowloon (Alibaba (US) Technology Co., Ltd.)
+  • 8.217.175.178 - Hong Kong, Kowloon (Alibaba (US) Technology Co., Ltd.)
+  • 8.217.211.96 - Hong Kong, Kowloon (Alibaba Cloud (Singapore) Private Limited)
+
+South Africa (12 IPs):
+  • 105.243.45.227 - Bloemfontein, Free State (Vodacom ENS)
+  • 102.210.7.59 - Brits, North West (Finstar - Sociedade de Investimento e Participacoes S.A)
+  • 105.245.122.161 - Pretoria, Gauteng (Vodacom)
+  • 197.65.27.12 - Rustenburg, North West (MTNSA)
+  • 197.184.92.75 - Johannesburg, Gauteng (RAIN GROUP HOLDINGS (PTY) LTD)
+  • 41.132.63.6 - Cape Town, Western Cape (WEBAFRICA)
+  • 41.113.223.252 - Johannesburg, Gauteng (MTNSA)
+  • 102.214.117.149 - Grahamstown, Eastern Cape (IIP1 Pty Ltd)
+  • 102.67.178.246 - East London, Eastern Cape (Echotel Pty Ltd)
+  • 102.33.32.56 - Midrand, Gauteng (Metrofibre Networx)
+  • 41.115.36.25 - Empangeni, KwaZulu-Natal (MTNSA)
+  • 197.101.126.23 - Cape Town, Western Cape (Dimension Data)
+
+Argentina (12 IPs):
+  • 186.39.89.185 - San Juan Bautista, Buenos Aires (Telefonica de Argentina)
+  • 38.156.100.3 - Mendoza, Mendoza (Tecnet Argentina S.A.)
+  • 181.117.13.50 - Olivos, Buenos Aires (Techtel LMDS Comunicaciones Interactivas S.A.)
+  • 186.182.168.40 - Santos Lugares, Buenos Aires (Techtel LMDS Comunicaciones Interactivas S.A.)
+  • 186.22.238.105 - Lomas de Zamora, Buenos Aires (Telecentro S.A.)
+  • 186.127.216.40 - Buenos Aires, Buenos Aires (Telecom Argentina S.A.)
+  • 190.177.224.219 - Ezeiza, Buenos Aires (Telefonica de Argentina)
+  • 201.182.114.2 - Arroyo Dulce, Buenos Aires (Coop de Serv Púb de Arroyo Dulce Ltda)
+  • 181.46.57.233 - Isidro Casanova, Buenos Aires (Telecentro S.A.)
+  • 45.228.189.94 - Oberá, Misiones (Obercom S.R.L.)
+  • 138.59.172.13 - Villa Dolores, Cordoba (Mauro Daniel Fortini (2F INFORMATICA))
+  • 148.222.203.105 - Buenos Aires, Buenos Aires F.D. (Starlink Chile SPA)
+
+Bangladesh (11 IPs):
+  • 182.48.83.128 - Khulna, Khulna Division (Corporate Office)
+  • 144.48.111.27 - Kāfrul, Dhaka Division (ICC Communication Ltd)
+  • 202.83.125.103 - Green Model Town, Dhaka Division (Max Hub Limited)
+  • 103.54.37.1 - Dhaka, Dhaka Division (Race Online Limited)
+  • 157.10.239.200 - Khulna, Khulna Division (Sunlit Network)
+  • 103.175.242.225 - Bhairab Bāzār, Dhaka Division (Discovery Internet | Narsingdi)
+  • 103.137.73.180 - Chittagong, Chittagong (Paradise Technologies Limited)
+  • 103.99.250.2 - Feni, Chittagong (TVN)
+  • 103.179.201.42 - Dukuria, Dhaka Division (Md Rasel29/A Commander House)
+  • 103.108.90.76 - Nārāyanganj, Dhaka Division (BKB Network)
+  • 180.149.232.38 - Dhaka, Dhaka Division (Digi Jadoo Broadband Ltd)
+
+India (10 IPs):
+  • 223.177.161.47 - Ludhiana, Punjab (Bharti Airtel Limited)
+  • 152.58.28.117 - Mumbai, Maharashtra (RELIANCEJIO)
+  • 117.204.183.132 - Thāne, Maharashtra (BSNL Internet)
+  • 103.209.132.36 - Kannur, Kerala (Kerala Vision Broad Band Private Limited)
+  • 152.56.146.106 - Varanasi, Uttar Pradesh (Reliance Jio Infocomm Limited)
+  • 106.219.186.198 - Lucknow, Uttar Pradesh (Bharti Airtel Limited)
+  • 152.56.178.178 - Bhopal, Madhya Pradesh (Reliance Jio Infocomm Limited)
+  • 42.108.17.119 - Delhi, National Capital Territory of Delhi (Vodafone Essar Limited-Value Added Services)
+  • 103.180.220.88 - Mumbai, Maharashtra (Hightec Network Solutions (OPC) Private Limited)
+  • 49.207.231.214 - Bengaluru, Karnataka (Beam Telecom Pvt Ltd)
+
+Ecuador (9 IPs):
+  • 177.234.250.50 - Ambato, Tungurahua Province (Ufinet Panama S.A.)
+  • 45.236.143.130 - Guayaquil, Guayas (Intercommerce S.A.)
+  • 45.224.99.70 - Portoviejo, Manabí (Ufinet Panama S.A.)
+  • 157.100.199.61 - Guayaquil, Guayas (Telconet S.A)
+  • 200.24.214.141 - Quito, Pichincha (Otecel S.A)
+  • 190.131.128.226 - Quito, Pichincha (Ecuadortelecom S.A.)
+  • 179.60.189.135 - Guayaquil, Guayas (Eliana Vanessa Morocho Oña)
+  • 191.100.121.253 - Cuenca, Azuay (ETAPA EP)
+  • 157.100.106.133 - Guayaquil, Guayas (Telconet S.A)
+
+Mexico (7 IPs):
+  • 200.110.105.114 - Rincón de Romos, Aguascalientes (Wistarip S De RL De CV)
+  • 201.119.199.8 - Iztapalapa, Mexico City (Uninet S.A. de C.V.)
+  • 136.226.112.201 - Mexico City, Mexico City (ZSCALER, INC.)
+  • 187.161.132.98 - Monterrey, Nuevo León (Television Internacional, S.A. de C.V.)
+  • 200.188.94.118 - Centro Municipality, Tabasco (Alestra, S. de R.L. de C.V.)
+  • 201.141.107.238 - Benito Juarez, Mexico City (Cablevisión, S.A. de C.V.)
+  • 187.156.160.197 - Saltillo, Coahuila (Uninet S.A. de C.V.)
+
+Tunisia (7 IPs):
+  • 197.26.227.46 - Nabeul, Nabeul Governorate (Orange Tunisie)
+  • 197.11.185.51 - Tunis, Tunis Governorate (STE INTERNET SMART SOLUTIONS)
+  • 102.158.182.150 - Sousse, Sousse Governorate (ADSL Home Topnet)
+  • 102.158.66.201 - Tunis, Tunis Governorate (ADSL Home Topnet)
+  • 102.159.43.218 - Bizerte, Bizerte Governorate (ADSL Home Topnet)
+  • 196.176.167.143 - Manouba, Manouba (ooredoo TN)
+  • 102.157.190.66 - Sousse, Sousse Governorate (ADSL Home Topnet)
+
+Kenya (6 IPs):
+  • 41.90.184.59 - Nairobi, Nairobi County (Safaricom Limited)
+  • 102.166.11.244 - Nairobi, Nairobi County (Jambonet Autonomous System)
+  • 102.213.209.1 - Imara Daima Estate, Nairobi County (Pepea Internet Limited)
+  • 102.22.210.131 - Nairobi, Nairobi County (syokinet2)
+  • 197.248.225.61 - Eldoret, Uasin Gishu County (Safaricom Limited)
+  • 41.90.44.205 - Nairobi, Nairobi County (Safaricom Limited)
+
+Morocco (5 IPs):
+  • 196.115.239.155 - Casablanca, Casablanca-Settat (MEDITELECOM)
+  • 196.75.64.177 - Temara, Rabat-Salé-Kénitra (ADSL Maroc telecom)
+  • 105.156.127.117 - Marrakesh, Marrakesh-Safi (ADSL Maroc telecom)
+  • 196.206.70.122 - Kenitra, Rabat-Salé-Kénitra (IP ADSL MarocTelecom)
+  • 196.127.117.116 - Casablanca, Casablanca-Settat (MEDITELECOM)
+
+Chile (5 IPs):
+  • 164.77.96.4 - Santiago, Santiago Metropolitan (Entel Chile S.A.)
+  • 201.246.48.208 - Peñalolén, Santiago Metropolitan (TELEFÓNICA CHILE S.A.)
+  • 190.5.38.21 - Talcahuano, Región del Biobío (Pacifico Cable SPA.)
+  • 181.42.139.85 - Santiago, Santiago Metropolitan (Entel Chile S.A.)
+  • 181.43.122.21 - Santiago, Santiago Metropolitan (Entel Chile S.A.)
+
+Colombia (5 IPs):
+  • 201.182.248.78 - Taminango, Nariño (SP SISTEMAS PALACIOS LTDA)
+  • 186.98.85.42 - Bogotá, Bogota D.C. (Colombia Telecomunicaciones S.a. ESP)
+  • 179.51.120.99 - Bogotá, Bogota D.C. (HV TELEVISION S.A.S)
+  • 45.230.33.36 - La Unión, Valle del Cauca Department (Insitel S.A.S.)
+  • 186.154.39.57 - Bogotá, Bogota D.C. (ETB - Colombia)
+
+Indonesia (5 IPs):
+  • 110.138.65.109 - Jakarta, Jakarta (PT. TELKOM INDONESIA)
+  • 182.10.98.65 - Bandung, West Java (PT Telekomunikasi Selular Indonesia)
+  • 182.8.195.23 - Semarang, Central Java (PT Telekomunikasi Selular Indonesia)
+  • 103.136.58.125 - Jakarta, Jakarta (MORATELINDONAP)
+  • 182.0.98.116 - Jakarta, Jakarta (PT Telekomunikasi Selular Indonesia)
+
+Venezuela (5 IPs):
+  • 38.222.71.114 - Coro, Falcón (Airtek Solutions C.A.)
+  • 38.222.15.242 - Coro, Falcón (Airtek Solutions C.A.)
+  • 38.248.130.18 - Araure, Portuguesa (Cogent Communications)
+  • 38.68.179.240 - Barquisimeto, Lara (Boom Solutions C.A.)
+  • 38.248.141.69 - Araure, Portuguesa (Cogent Communications)
+
+Jordan (4 IPs):
+  • 188.123.162.30 - Amman, Amman Governorate (Al-hadatheh Lil-itisalat WA Al-technologia CO.)
+  • 5.45.138.66 - Amman, Amman Governorate (Umniah Lil-Hawatef Al-Mutanaqelah Co.)
+  • 176.28.254.243 - Amman, Amman Governorate (ZAIN)
+  • 212.34.23.211 - Amman, Amman Governorate (JTC)
+
+Bolivia (4 IPs):
+  • 177.222.113.167 - La Paz, La Paz Department (Telefónica Celular de Bolivia S.A.)
+  • 200.58.78.41 - Cochabamba, Departamento de Cochabamba (Comteco Ltda)
+  • 192.223.106.7 - Santa Cruz, Santa Cruz Department (Telefónica Celular de Bolivia S.A.)
+  • 189.28.94.63 - La Paz, La Paz Department (Telefónica Celular de Bolivia S.A.)
+
+Algeria (4 IPs):
+  • 197.119.33.26 - Djelfa, Djelfa (Algerie Telecom djaweb)
+  • 154.246.176.123 - Sétif, Sétif (new)
+  • 105.110.82.235 - Constantine, Constantine (Algerie Telecom)
+  • 197.202.200.1 - Batna City, Batna (4 djaweb de AS fawri)
+
+Canada (4 IPs):
+  • 54.39.203.27 - Beauharnois, Quebec (OVH Hosting)
+  • 148.113.128.217 - Beauharnois, Quebec (OVH Hosting)
+  • 54.39.203.42 - Beauharnois, Quebec (OVH Hosting)
+  • 62.93.167.107 - Montreal, Quebec (Datacamp Limited)
+
+Bahrain (3 IPs):
+  • 77.69.220.38 - Hamad Town, Northern (Bahrain Telcommunication Company)
+  • 84.255.184.127 - Hamad Town, Northern (Bahrain Telcommunication Company)
+  • 109.161.182.122 - Hamad Town, Northern (Zain Bahrain WiMax Domain(s))
+
+Uzbekistan (3 IPs):
+  • 95.214.210.119 - Salor, Tashkent Region (Unitel LLC)
+  • 93.171.211.143 - Tashkent, Tashkent (OOO "Gals Telecom")
+  • 31.148.167.244 - Tashkent, Tashkent (Inform-Service TV Ltd.)
+
+Oman (3 IPs):
+  • 5.37.230.110 - Seeb, Muscat (OmanMobile Telecommunication company LLC)
+  • 37.28.64.255 - Seeb, Muscat (Nawras ISP (Oman))
+  • 37.40.226.197 - Seeb, Muscat (OmanMobile Telecommunication company LLC)
+
+Egypt (3 IPs):
+  • 154.177.252.114 - Giza, Giza (TE Data)
+  • 197.162.143.158 - Giza, Giza (Link Egypt (Link.NET))
+  • 197.39.34.178 - Giza, Giza (TE Data)
+
+United Arab Emirates (3 IPs):
+  • 176.205.6.12 - Abu Dhabi, Abu Dhabi (Emirates Telecommunications Corporation)
+  • 5.107.151.243 - Sharjah, Sharjah (Emirates Telecommunications Corporation)
+  • 5.31.48.176 - Sharjah, Sharjah (Emirates Integrated Telecommunications Company PJSC)
+
+Paraguay (3 IPs):
+  • 181.91.84.91 - Asunción, Asunción (Núcleo S.A.)
+  • 181.127.28.242 - Asunción, Asunción (Telecel S.A.)
+  • 181.94.228.74 - Asunción, Asunción (Núcleo S.A.)
+
+Dominican Republic (2 IPs):
+  • 206.53.50.26 - Santo Domingo, Nacional (Internet Utilities NA LLC)
+  • 45.229.35.66 - Santo Domingo, Nacional (Gold Data USA Inc)
+
+Lebanon (2 IPs):
+  • 185.84.106.195 - Byblos, Mohafazat Mont-Liban (Top Net SARL)
+  • 82.146.183.20 - Baabda, Mohafazat Mont-Liban (IncoNet Data Management sal)
+
+Iran (2 IPs):
+  • 188.136.183.202 - Isfahan, Isfahan (Tose'h Fanavari Ertebabat Pasargad Arian Co. PJS)
+  • 213.176.90.103 - Tehran, Tehran (wcd)
+
+Ethiopia (2 IPs):
+  • 196.191.159.203 - Awasa, Sidama Region (Ethiotelecom)
+  • 102.218.50.229 - Addis Ababa, Addis Ababa (STEP)
+
+Malaysia (2 IPs):
+  • 124.13.192.226 - Kuala Lumpur, Kuala Lumpur (TM TECHNOLOGY SERVICES SDN BHD)
+  • 121.121.49.20 - Kuala Lumpur, Kuala Lumpur (Maxis Broadband Sdn.Bhd)
+
+Ivory Coast (2 IPs):
+  • 102.212.189.18 - Abidjan, Abidjan Autonomous District (Atlantique Telecom (Cote d'Ivoire))
+  • 102.209.220.95 - Abidjan, Abidjan Autonomous District (Ftth Service)
+
+Palestinian Territory (1 IPs):
+  • 118.107.183.86 - Surif, West Bank (ShenZhen rainbow Computer Network company Limited)
+
+Kuwait (1 IPs):
+  • 37.34.205.72 - As Sālimīyah, Hawalli (ZAIN KW)
+
+Guyana (1 IPs):
+  • 190.80.106.70 - Georgetown, Demerara-Mahaica (Guyana Telephone & Telegraph Co.)
+
+Congo Republic (1 IPs):
+  • 102.141.49.136 - Djambala, Plateaux (GVA Cote d'Ivoire SAS)
+
+Palestine (1 IPs):
+  • 139.190.180.225 - Nablus, Nablus Governorate (Palestine Telecommunications Company)
+
+Armenia (1 IPs):
+  • 87.241.158.138 - Yerevan, Yerevan (ArmenTel)
+
+Peru (1 IPs):
+  • 38.253.150.100 - Lima, Lima Province (Wi-net Telecom S.A.C.)
+
+Guatemala (1 IPs):
+  • 181.209.186.144 - Guatemala City, Guatemala (Telgua)
+
+Albania (1 IPs):
+  • 79.106.123.230 - Tirana, Tirana (BROADBAND-SEGMENT)
+
+Romania (1 IPs):
+  • 86.122.227.133 - Râmnicu Vâlcea, Vâlcea County (RCS & RDS)
+
+Syria (1 IPs):
+  • 5.155.14.66 - Ḩarastā, Rif-dimashq (ISP-TARASSUL)
+
+Uruguay (1 IPs):
+  • 186.54.30.13 - Montevideo, Montevideo Department (Administracion Nacional de Telecomunicaciones)
+
+Serbia (1 IPs):
+  • 185.71.90.47 - Belgrade, Belgrade (ISP Exe Net Srbija)
+
+Georgia (1 IPs):
+  • 213.200.31.207 - Kutaisi, Imereti (Caucasus Online LLC)
+
+Moldova (1 IPs):
+  • 89.28.36.206 - Chisinau, Chișinău Municipality (SC STARNET SRL)
+
+Honduras (1 IPs):
+  • 190.53.249.237 - Tegucigalpa, Francisco Morazán Department (Telefónica Celular S.A)
+
+Israel (1 IPs):
+  • 46.210.220.193 - Tel Aviv, Tel Aviv (Cellcom Fixed Line Communication L.P)
+
+Saudi Arabia (1 IPs):
+  • 50.119.40.255 - Riyadh, Riyadh Region (STC FBB)
+
+Ireland (1 IPs):
+  • 37.228.242.11 - Dublin, Leinster (NTL Ireland)
+
+The Netherlands (1 IPs):
+  • 193.142.147.209 - Amsterdam, North Holland (ColocaTel Inc.)
+
+Spain (1 IPs):
+  • 151.241.216.79 - Madrid, Madrid (Hostkey B.V.)
+
+Panama (1 IPs):
+  • 190.32.61.167 - Panama City, Provincia de Panamá (Cable & Wireless Panama)

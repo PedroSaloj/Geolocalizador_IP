@@ -1,0 +1,96 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2026-01-02 09:27:59
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 63
+Análisis exitosos: 63
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 9
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+Germany (25 IPs):
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.145 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 172.105.73.148 - Frankfurt am Main, Hesse (Akamai Technologies)
+  • 172.105.73.148 - Frankfurt am Main, Hesse (Akamai Technologies)
+  • 194.180.49.145 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.145 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+
+United States (20 IPs):
+  • 198.58.117.211 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 104.156.155.4 - Honolulu, Hawaii (Academy Internet Research Limited Liability Company)
+  • 198.58.117.211 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 45.79.190.216 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 104.156.155.4 - Honolulu, Hawaii (Academy Internet Research Limited Liability Company)
+  • 104.156.155.4 - Honolulu, Hawaii (Academy Internet Research Limited Liability Company)
+  • 69.164.213.157 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 18.118.107.228 - Dublin, Ohio (Amazon.com, Inc.)
+  • 52.15.78.252 - Dublin, Ohio (Amazon.com, Inc.)
+  • 3.142.97.232 - Dublin, Ohio (Amazon.com, Inc.)
+  • 172.233.178.66 - Miami, Florida (Akamai Technologies, Inc.)
+  • 3.23.59.18 - Dublin, Ohio (Amazon.com, Inc.)
+  • 3.144.239.16 - Dublin, Ohio (Amazon.com, Inc.)
+  • 3.15.179.241 - Dublin, Ohio (Amazon.com, Inc.)
+  • 172.233.178.66 - Miami, Florida (Akamai Technologies, Inc.)
+  • 172.232.9.106 - Chicago, Illinois (Akamai Technologies, Inc.)
+  • 104.152.52.100 - Chicago, Illinois (Rethem Hosting LLC)
+  • 3.144.120.14 - Dublin, Ohio (Amazon.com, Inc.)
+  • 18.117.109.14 - Dublin, Ohio (Amazon.com, Inc.)
+  • 172.232.9.106 - Chicago, Illinois (Akamai Technologies, Inc.)
+
+United Kingdom (4 IPs):
+  • 178.128.37.88 - Slough, England (DigitalOcean, LLC)
+  • 144.126.206.252 - Slough, England (DigitalOcean, LLC)
+  • 188.166.171.180 - Slough, England (DigitalOcean, LLC)
+  • 139.162.225.221 - London, England (Akamai Technologies, Inc.)
+
+The Netherlands (4 IPs):
+  • 46.17.96.38 - Amsterdam, North Holland (Hostkey B.V.)
+  • 217.21.193.74 - Groningen, Groningen (Osso B.V.)
+  • 46.17.96.38 - Amsterdam, North Holland (Hostkey B.V.)
+  • 46.17.96.38 - Amsterdam, North Holland (Hostkey B.V.)
+
+Seychelles (4 IPs):
+  • 79.124.62.162 - Victoria, La Rivière Anglaise (DM AUTO EOOD)
+  • 79.124.62.174 - Victoria, La Rivière Anglaise (DM AUTO EOOD)
+  • 79.124.62.166 - Victoria, La Rivière Anglaise (DM AUTO EOOD)
+  • 79.124.62.162 - Victoria, La Rivière Anglaise (DM AUTO EOOD)
+
+France (2 IPs):
+  • 62.210.132.19 - Paris, Île-de-France (Online S.A.S.)
+  • 62.210.136.166 - Paris, Île-de-France (Online S.A.S.)
+
+Spain (2 IPs):
+  • 172.233.111.227 - Madrid, Madrid (Akamai Technologies, Inc.)
+  • 172.233.111.227 - Madrid, Madrid (Akamai Technologies, Inc.)
+
+Iran (1 IPs):
+  • 176.117.107.46 - Tehran, Tehran (Noavaran System Sarv Co.Ltd)
+
+India (1 IPs):
+  • 172.105.58.98 - Mumbai, Maharashtra (Akamai Technologies)

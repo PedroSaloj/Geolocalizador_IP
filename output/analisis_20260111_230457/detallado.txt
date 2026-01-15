@@ -1,0 +1,156 @@
+================================================================================
+REPORTE DETALLADO DE GEOLOCALIZACIÓN DE IPs
+================================================================================
+Fecha y hora: 2026-01-11 23:04:57
+Total de registros: 15
+
+REGISTRO #001
+---------------
+IP: 165.227.98.222
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Clifton
+Región: New Jersey (NJ)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #002
+---------------
+IP: 8.138.206.71
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Guangzhou
+Región: Guangdong (GD)
+ISP: Hangzhou Alibaba Advertising Co., Ltd.
+AS: AS37963 Hangzhou Alibaba Advertising Co.,Ltd.
+
+REGISTRO #003
+---------------
+IP: 147.182.205.88
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Santa Clara
+Región: California (CA)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #004
+---------------
+IP: 39.99.148.147
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Beijing
+Región: Beijing (BJ)
+ISP: Hangzhou Alibaba Advertising Co
+AS: AS37963 Hangzhou Alibaba Advertising Co.,Ltd.
+
+REGISTRO #005
+---------------
+IP: 115.190.249.199
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Beijing
+Región: Beijing (BJ)
+ISP: GWBN-WUHAN's IP
+AS: AS137718 Beijing Volcano Engine Technology Co., Ltd.
+
+REGISTRO #006
+---------------
+IP: 207.154.232.101
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Frankfurt am Main
+Región: Hesse (HE)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #007
+---------------
+IP: 8.138.44.199
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Guangzhou
+Región: Guangdong (GD)
+ISP: Hangzhou Alibaba Advertising Co., Ltd.
+AS: AS37963 Hangzhou Alibaba Advertising Co.,Ltd.
+
+REGISTRO #008
+---------------
+IP: 192.3.176.47
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Buffalo
+Región: New York (NY)
+ISP: HostPapa
+AS: AS36352 HostPapa
+
+REGISTRO #009
+---------------
+IP: 39.99.148.147
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Beijing
+Región: Beijing (BJ)
+ISP: Hangzhou Alibaba Advertising Co
+AS: AS37963 Hangzhou Alibaba Advertising Co.,Ltd.
+
+REGISTRO #010
+---------------
+IP: 161.35.92.75
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #011
+---------------
+IP: 104.131.185.141
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Clifton
+Región: New Jersey (NJ)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #012
+---------------
+IP: 64.226.92.248
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Frankfurt am Main
+Región: Hesse (HE)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #013
+---------------
+IP: 101.126.143.51
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Haidian
+Región: Beijing (BJ)
+ISP: Beijing Volcano Engine Technology Co., Ltd.
+AS: AS137718 Beijing Volcano Engine Technology Co., Ltd.
+
+REGISTRO #014
+---------------
+IP: 156.225.23.82
+Estado: ÉXITO
+País: Hong Kong (HK)
+Ciudad: Hong Kong
+Región: Kowloon ()
+ISP: Vapeline Technology
+AS: AS401696 cognetcloud INC
+
+REGISTRO #015
+---------------
+IP: 203.171.29.193
+Estado: ÉXITO
+País: Vietnam (VN)
+Ciudad: Hanoi
+Región: Hanoi (HN)
+ISP: CMC Telecom Infrastructure Company
+AS: AS45903 CMC Telecom Infrastructure Company
+

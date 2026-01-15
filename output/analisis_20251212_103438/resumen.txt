@@ -1,0 +1,137 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2025-12-12 10:34:38
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 108
+Análisis exitosos: 108
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 7
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+United States (74 IPs):
+  • 172.233.190.104 - Miami, Florida (Akamai Technologies, Inc.)
+  • 18.191.16.102 - Dublin, Ohio (Amazon.com, Inc.)
+  • 74.207.252.24 - Fremont, California (Akamai Technologies, Inc.)
+  • 172.232.186.12 - Tukwila, Washington (Akamai Technologies, Inc.)
+  • 18.118.107.228 - Dublin, Ohio (Amazon.com, Inc.)
+  • 18.191.69.170 - Dublin, Ohio (Amazon.com, Inc.)
+  • 74.207.252.24 - Fremont, California (Akamai Technologies, Inc.)
+  • 172.234.246.109 - Tukwila, Washington (Akamai Technologies, Inc.)
+  • 18.116.239.38 - Dublin, Ohio (Amazon.com, Inc.)
+  • 172.233.178.66 - Miami, Florida (Akamai Technologies, Inc.)
+  • 3.19.240.76 - Dublin, Ohio (Amazon.com, Inc.)
+  • 74.207.252.24 - Fremont, California (Akamai Technologies, Inc.)
+  • 45.79.7.213 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 97.107.134.31 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 104.237.132.63 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 172.104.5.74 - Cedar Knolls, New Jersey (Akamai Technologies)
+  • 45.33.75.28 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 50.116.2.219 - Fremont, California (Akamai Technologies, Inc.)
+  • 74.207.240.187 - Fremont, California (Akamai Technologies, Inc.)
+  • 194.195.208.25 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 96.126.98.20 - Fremont, California (Akamai Technologies, Inc.)
+  • 72.14.186.195 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 45.33.7.4 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 50.116.30.65 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 45.56.94.61 - Fremont, California (Akamai Technologies, Inc.)
+  • 45.33.113.96 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 97.107.139.94 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 143.42.227.223 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 45.33.88.175 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 104.237.132.65 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 194.195.208.6 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 50.116.44.176 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.33.12.231 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 104.237.132.58 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 162.216.18.241 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 45.33.96.174 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 194.195.208.213 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 50.116.44.20 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 96.126.106.177 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 192.155.84.147 - Fremont, California (Akamai Technologies, Inc.)
+  • 45.79.214.23 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 50.116.23.44 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 50.116.23.67 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 45.79.214.253 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.33.16.187 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 173.255.248.25 - Fremont, California (Akamai Technologies, Inc.)
+  • 173.230.155.151 - Fremont, California (Akamai Technologies, Inc.)
+  • 74.207.253.160 - Fremont, California (Akamai Technologies, Inc.)
+  • 173.255.247.156 - Fremont, California (Akamai Technologies, Inc.)
+  • 45.79.214.122 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.33.96.41 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.79.214.237 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 139.144.135.236 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 45.56.72.13 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 45.56.82.11 - Fremont, California (Akamai Technologies, Inc.)
+  • 45.79.67.28 - Fremont, California (Akamai Technologies, Inc.)
+  • 139.177.206.6 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 96.126.98.168 - Fremont, California (Akamai Technologies, Inc.)
+  • 192.155.84.74 - Fremont, California (Akamai Technologies, Inc.)
+  • 45.33.96.214 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.79.175.85 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 50.116.23.178 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 104.237.150.123 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 194.195.208.70 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 162.216.16.86 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 45.56.100.206 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 173.230.155.26 - Fremont, California (Akamai Technologies, Inc.)
+  • 143.42.188.111 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 3.144.192.36 - Dublin, Ohio (Amazon.com, Inc.)
+  • 3.17.207.148 - Dublin, Ohio (Amazon.com, Inc.)
+  • 74.207.237.5 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 3.141.153.201 - Dublin, Ohio (Amazon.com, Inc.)
+  • 3.22.234.7 - Dublin, Ohio (Amazon.com, Inc.)
+  • 198.58.117.211 - Richardson, Texas (Akamai Technologies, Inc.)
+
+Germany (17 IPs):
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+
+The Netherlands (11 IPs):
+  • 80.82.65.213 - Amsterdam, North Holland (IP Volume inc)
+  • 89.248.165.108 - Amsterdam, North Holland (IP Volume inc)
+  • 89.248.165.88 - Amsterdam, North Holland (IP Volume inc)
+  • 45.140.222.64 - Amsterdam, North Holland (IP Volume inc)
+  • 80.82.65.213 - Amsterdam, North Holland (IP Volume inc)
+  • 176.65.132.86 - Eygelshoven, Limburg (Pfcloud UG)
+  • 89.248.165.205 - Amsterdam, North Holland (IP Volume inc)
+  • 45.140.222.62 - Amsterdam, North Holland (IP Volume inc)
+  • 195.24.237.172 - Eygelshoven, Limburg (Netiface Limited)
+  • 193.32.162.213 - Amsterdam, North Holland (Unmanaged LTD)
+  • 193.32.162.213 - Amsterdam, North Holland (Unmanaged LTD)
+
+China (3 IPs):
+  • 118.31.248.145 - Hangzhou, Zhejiang (Hangzhou Alibaba Advertising Co)
+  • 61.138.228.132 - Xingfulu, Xinjiang (Chinanet)
+  • 182.100.119.4 - Guangzhou, Guangdong (Chinanet)
+
+Iran (1 IPs):
+  • 176.117.107.91 - Tehran, Tehran (Noavaran System Sarv Co.Ltd)
+
+France (1 IPs):
+  • 5.189.176.39 - Lauterbourg, Grand Est (Contabo GmbH)
+
+Japan (1 IPs):
+  • 185.195.66.91 - Shibuya City, Tokyo (M247 Europe SRL)

@@ -1,0 +1,55 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2026-01-15 09:01:03
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 36
+Análisis exitosos: 35
+Análisis fallidos: 1
+Tasa de éxito: 97.2%
+Países únicos encontrados: 1
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+United States (35 IPs):
+  • 72.14.186.195 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 50.116.2.219 - Fremont, California (Akamai Technologies, Inc.)
+  • 173.255.248.25 - Fremont, California (Akamai Technologies, Inc.)
+  • 97.107.139.94 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 194.195.208.70 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.79.214.237 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.56.82.11 - Fremont, California (Akamai Technologies, Inc.)
+  • 45.33.75.28 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 173.255.247.156 - Fremont, California (Akamai Technologies, Inc.)
+  • 104.237.132.65 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 45.79.67.28 - Fremont, California (Akamai Technologies, Inc.)
+  • 104.237.132.58 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 194.195.208.25 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.56.94.61 - Fremont, California (Akamai Technologies, Inc.)
+  • 45.56.100.206 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 96.126.98.20 - Fremont, California (Akamai Technologies, Inc.)
+  • 45.33.16.187 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 162.216.18.241 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 143.42.188.111 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 45.33.96.41 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.33.113.96 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 50.116.44.176 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.33.96.214 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.79.7.213 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 45.33.7.4 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 173.230.155.26 - Fremont, California (Akamai Technologies, Inc.)
+  • 194.195.208.213 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 96.126.98.168 - Fremont, California (Akamai Technologies, Inc.)
+  • 74.207.253.160 - Fremont, California (Akamai Technologies, Inc.)
+  • 194.195.208.6 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 139.177.206.6 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.79.214.23 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 50.116.23.67 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 50.116.23.44 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 45.56.72.13 - Richardson, Texas (Akamai Technologies, Inc.)
+
+Error API (1 IPs):
+  • 143:42.227.223 - ERROR: invalid query

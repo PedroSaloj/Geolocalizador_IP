@@ -1,0 +1,62 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2025-12-16 14:08:13
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 39
+Análisis exitosos: 39
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 4
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+Germany (21 IPs):
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 213.209.143.72 - Augsburg, Bavaria (Railnet LLC)
+  • 213.209.143.72 - Augsburg, Bavaria (Railnet LLC)
+  • 213.209.143.72 - Augsburg, Bavaria (Railnet LLC)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 213.209.143.74 - Augsburg, Bavaria (Railnet LLC)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+
+United States (11 IPs):
+  • 3.21.171.90 - Dublin, Ohio (Amazon.com, Inc.)
+  • 3.16.213.130 - Dublin, Ohio (Amazon.com, Inc.)
+  • 198.58.117.211 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 74.207.237.5 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.33.28.47 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 3.16.148.58 - Dublin, Ohio (Amazon.com, Inc.)
+  • 18.191.16.102 - Dublin, Ohio (Amazon.com, Inc.)
+  • 3.142.97.232 - Dublin, Ohio (Amazon.com, Inc.)
+  • 3.142.219.55 - Dublin, Ohio (Amazon.com, Inc.)
+  • 172.234.143.92 - Ashburn, Virginia (Akamai Technologies, Inc.)
+  • 74.207.237.5 - Atlanta, Georgia (Akamai Technologies, Inc.)
+
+The Netherlands (6 IPs):
+  • 45.140.222.62 - Amsterdam, North Holland (IP Volume inc)
+  • 45.140.222.61 - Amsterdam, North Holland (IP Volume inc)
+  • 45.140.222.67 - Amsterdam, North Holland (IP Volume inc)
+  • 45.140.222.61 - Amsterdam, North Holland (IP Volume inc)
+  • 176.65.148.203 - Eygelshoven, Limburg (Pfcloud UG)
+  • 176.65.148.203 - Eygelshoven, Limburg (Pfcloud UG)
+
+Iran (1 IPs):
+  • 62.60.131.126 - Tehran, Tehran (Feo Prest SRL)

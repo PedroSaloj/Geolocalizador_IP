@@ -1,0 +1,47 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2026-01-12 11:48:24
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 30
+Análisis exitosos: 30
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 1
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+United States (30 IPs):
+  • 18.97.19.170 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 44.220.185.162 - Ashburn, Virginia (Amazon.com)
+  • 18.97.19.164 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 44.220.188.156 - Ashburn, Virginia (Amazon.com)
+  • 44.220.188.65 - Ashburn, Virginia (Amazon.com)
+  • 44.220.188.164 - Ashburn, Virginia (Amazon.com)
+  • 44.220.188.103 - Ashburn, Virginia (Amazon.com)
+  • 44.220.188.64 - Ashburn, Virginia (Amazon.com)
+  • 18.97.26.83 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 98.80.4.1 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 44.220.185.202 - Ashburn, Virginia (Amazon.com)
+  • 98.80.4.13 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 139.144.52.241 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 15.204.142.151 - Reston, Virginia (OVH SAS)
+  • 44.220.185.245 - Ashburn, Virginia (Amazon.com)
+  • 96.126.117.80 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 18.97.26.37 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 98.80.4.28 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.5.115 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.26.16 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 44.220.185.16 - Ashburn, Virginia (Amazon.com)
+  • 44.220.185.18 - Ashburn, Virginia (Amazon.com)
+  • 44.220.188.161 - Ashburn, Virginia (Amazon.com)
+  • 18.97.26.50 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 98.80.4.120 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 98.80.4.59 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.19.134 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 44.220.185.186 - Ashburn, Virginia (Amazon.com)
+  • 18.97.26.17 - Ashburn, Virginia (Amazon.com, Inc.)
+  • 18.97.19.237 - Ashburn, Virginia (Amazon.com, Inc.)

@@ -1,0 +1,146 @@
+================================================================================
+REPORTE DETALLADO DE GEOLOCALIZACIÓN DE IPs
+================================================================================
+Fecha y hora: 2025-12-11 11:13:33
+Total de registros: 14
+
+REGISTRO #001
+---------------
+IP: 177.126.132.44
+Estado: ÉXITO
+País: Brazil (BR)
+Ciudad: Artur Nogueira
+Región: São Paulo (SP)
+ISP: Net Aki Internet Ltda
+AS: AS262343 Net Aki Internet Ltda
+
+REGISTRO #002
+---------------
+IP: 35.174.173.167
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: Amazon.com, Inc.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #003
+---------------
+IP: 39.99.148.147
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Beijing
+Región: Beijing (BJ)
+ISP: Hangzhou Alibaba Advertising Co
+AS: AS37963 Hangzhou Alibaba Advertising Co.,Ltd.
+
+REGISTRO #004
+---------------
+IP: 8.135.237.87
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Shenzhen
+Región: Guangdong (GD)
+ISP: Hangzhou Alibaba Advertising Co., Ltd.
+AS: AS37963 Hangzhou Alibaba Advertising Co.,Ltd.
+
+REGISTRO #005
+---------------
+IP: 192.171.62.226
+Estado: ÉXITO
+País: Canada (CA)
+Ciudad: Unionville
+Región: Ontario (ON)
+ISP: TekSavvy Solutions, Inc.
+AS: AS5645 TekSavvy Solutions, Inc.
+
+REGISTRO #006
+---------------
+IP: 117.50.192.225
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Beijing
+Región: Beijing (BJ)
+ISP: UCLOUD
+AS: AS23724 IDC, China Telecommunications Corporation
+
+REGISTRO #007
+---------------
+IP: 45.132.1.213
+Estado: ÉXITO
+País: Germany (DE)
+Ciudad: Frankfurt Am Main
+Región: Hesse (HE)
+ISP: Miglovets Egor Andreevich
+AS: AS210546 Miglovets Egor Andreevich
+
+REGISTRO #008
+---------------
+IP: 113.141.70.64
+Estado: ÉXITO
+País: China (CN)
+Ciudad: Xincheng
+Región: Shaanxi (SN)
+ISP: CHINANET SHAANXI province Cloud Base network
+AS: AS134768 CHINANET SHAANXI province Cloud Base network
+
+REGISTRO #009
+---------------
+IP: 167.99.222.32
+Estado: ÉXITO
+País: The Netherlands (NL)
+Ciudad: Amsterdam
+Región: North Holland (NH)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #010
+---------------
+IP: 98.93.83.253
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Ashburn
+Región: Virginia (VA)
+ISP: AT&T Corp.
+AS: AS14618 Amazon.com, Inc.
+
+REGISTRO #011
+---------------
+IP: 103.67.244.227
+Estado: ÉXITO
+País: Indonesia (ID)
+Ciudad: Jakarta
+Región: Jakarta (JK)
+ISP: PT Deneva
+AS: AS138115 PT Deneva
+
+REGISTRO #012
+---------------
+IP: 64.23.249.58
+Estado: ÉXITO
+País: United States (US)
+Ciudad: Santa Clara
+Región: California (CA)
+ISP: DigitalOcean, LLC
+AS: AS14061 DigitalOcean, LLC
+
+REGISTRO #013
+---------------
+IP: 152.32.240.168
+Estado: ÉXITO
+País: Hong Kong (HK)
+Ciudad: Hong Kong
+Región: Kowloon ()
+ISP: UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+AS: AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+
+REGISTRO #014
+---------------
+IP: 191.13.136.179
+Estado: ÉXITO
+País: Brazil (BR)
+Ciudad: Americana
+Región: São Paulo (SP)
+ISP: Vivo
+AS: AS27699 TELEFÔNICA BRASIL S.A
+

@@ -1,0 +1,101 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2026-01-14 11:36:20
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 76
+Análisis exitosos: 76
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 5
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+United States (55 IPs):
+  • 139.144.135.236 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 74.207.253.160 - Fremont, California (Akamai Technologies, Inc.)
+  • 45.56.94.61 - Fremont, California (Akamai Technologies, Inc.)
+  • 173.230.155.151 - Fremont, California (Akamai Technologies, Inc.)
+  • 139.177.206.6 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.33.75.28 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 45.79.214.23 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.79.214.253 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 173.230.155.26 - Fremont, California (Akamai Technologies, Inc.)
+  • 97.107.134.31 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 45.33.96.214 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.79.214.237 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 194.195.208.213 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 97.107.139.94 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 45.33.7.4 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 104.237.132.63 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 45.79.7.213 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 50.116.23.67 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 50.116.44.20 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 194.195.208.25 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 45.33.16.187 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 96.126.98.168 - Fremont, California (Akamai Technologies, Inc.)
+  • 104.237.150.123 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 45.79.175.85 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 45.33.96.41 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 173.255.247.156 - Fremont, California (Akamai Technologies, Inc.)
+  • 192.155.84.74 - Fremont, California (Akamai Technologies, Inc.)
+  • 96.126.98.20 - Fremont, California (Akamai Technologies, Inc.)
+  • 45.56.100.206 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 45.56.72.13 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 173.255.248.25 - Fremont, California (Akamai Technologies, Inc.)
+  • 50.116.2.219 - Fremont, California (Akamai Technologies, Inc.)
+  • 194.195.208.70 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 50.116.30.65 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 172.104.5.74 - Cedar Knolls, New Jersey (Akamai Technologies)
+  • 50.116.23.44 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 45.79.214.122 - Atlanta, Georgia (Akamai Technologies, Inc.)
+  • 18.117.109.14 - Dublin, Ohio (Amazon.com, Inc.)
+  • 18.119.13.69 - Dublin, Ohio (Amazon.com, Inc.)
+  • 50.116.23.178 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 45.33.88.175 - Cedar Knolls, New Jersey (Akamai Technologies, Inc.)
+  • 104.237.132.65 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 13.59.16.128 - Dublin, Ohio (Amazon.com, Inc.)
+  • 104.156.155.8 - Honolulu, Hawaii (Academy Internet Research Limited Liability Company)
+  • 3.14.82.245 - Dublin, Ohio (Amazon.com, Inc.)
+  • 3.144.239.16 - Dublin, Ohio (Amazon.com, Inc.)
+  • 13.59.132.170 - Dublin, Ohio (Amazon.com, Inc.)
+  • 198.58.117.211 - Richardson, Texas (Akamai Technologies, Inc.)
+  • 18.189.28.87 - Dublin, Ohio (Amazon.com, Inc.)
+  • 18.118.107.228 - Dublin, Ohio (Amazon.com, Inc.)
+  • 104.156.155.8 - Honolulu, Hawaii (Academy Internet Research Limited Liability Company)
+  • 18.221.180.165 - Dublin, Ohio (Amazon.com, Inc.)
+  • 3.18.108.78 - Dublin, Ohio (Amazon.com, Inc.)
+  • 18.219.47.173 - Dublin, Ohio (Amazon.com, Inc.)
+  • 172.233.190.104 - Miami, Florida (Akamai Technologies, Inc.)
+
+Germany (14 IPs):
+  • 194.180.49.218 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.217 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 77.90.185.43 - Augsburg, Bavaria (Inside Network LTD)
+  • 77.90.185.235 - Augsburg, Bavaria (Inside Network LTD)
+  • 194.180.49.218 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.217 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 194.180.49.217 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+  • 77.90.185.52 - Augsburg, Bavaria (Inside Network LTD)
+  • 194.180.49.70 - Berngau, Bavaria (MEVSPACE sp. z o.o.)
+
+United Kingdom (3 IPs):
+  • 82.147.84.77 - London, England (BAXET)
+  • 82.147.84.74 - London, England (BAXET)
+  • 82.147.84.38 - London, England (BAXET)
+
+Russia (3 IPs):
+  • 82.147.85.37 - Noril'sk, Krasnoyarsk Krai (Nerushenko Vyacheslav Nikolaevich)
+  • 82.147.85.33 - Noril'sk, Krasnoyarsk Krai (Nerushenko Vyacheslav Nikolaevich)
+  • 82.147.85.37 - Noril'sk, Krasnoyarsk Krai (Nerushenko Vyacheslav Nikolaevich)
+
+The Netherlands (1 IPs):
+  • 176.65.148.92 - Eygelshoven, Limburg (Pfcloud UG (haftungsbeschrankt))

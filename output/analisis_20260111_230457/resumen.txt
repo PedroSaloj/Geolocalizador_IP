@@ -1,0 +1,42 @@
+============================================================
+REPORTE DE ANÁLISIS DE GEOLOCALIZACIÓN DE IPs
+============================================================
+Fecha y hora: 2026-01-11 23:04:57
+
+RESUMEN ESTADÍSTICO:
+--------------------
+Total de IPs analizadas: 15
+Análisis exitosos: 15
+Análisis fallidos: 0
+Tasa de éxito: 100.0%
+Países únicos encontrados: 6
+
+DISTRIBUCIÓN POR PAÍS:
+-------------------------
+
+China (6 IPs):
+  • 8.138.206.71 - Guangzhou, Guangdong (Hangzhou Alibaba Advertising Co., Ltd.)
+  • 39.99.148.147 - Beijing, Beijing (Hangzhou Alibaba Advertising Co)
+  • 115.190.249.199 - Beijing, Beijing (GWBN-WUHAN's IP)
+  • 8.138.44.199 - Guangzhou, Guangdong (Hangzhou Alibaba Advertising Co., Ltd.)
+  • 39.99.148.147 - Beijing, Beijing (Hangzhou Alibaba Advertising Co)
+  • 101.126.143.51 - Haidian, Beijing (Beijing Volcano Engine Technology Co., Ltd.)
+
+United States (4 IPs):
+  • 165.227.98.222 - Clifton, New Jersey (DigitalOcean, LLC)
+  • 147.182.205.88 - Santa Clara, California (DigitalOcean, LLC)
+  • 192.3.176.47 - Buffalo, New York (HostPapa)
+  • 104.131.185.141 - Clifton, New Jersey (DigitalOcean, LLC)
+
+Germany (2 IPs):
+  • 207.154.232.101 - Frankfurt am Main, Hesse (DigitalOcean, LLC)
+  • 64.226.92.248 - Frankfurt am Main, Hesse (DigitalOcean, LLC)
+
+The Netherlands (1 IPs):
+  • 161.35.92.75 - Amsterdam, North Holland (DigitalOcean, LLC)
+
+Hong Kong (1 IPs):
+  • 156.225.23.82 - Hong Kong, Kowloon (Vapeline Technology)
+
+Vietnam (1 IPs):
+  • 203.171.29.193 - Hanoi, Hanoi (CMC Telecom Infrastructure Company)
